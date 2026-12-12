@@ -133,7 +133,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
   font: inherit; font-size: 0.95rem; cursor: pointer; text-decoration: none;
   &:hover { border-color: var(--accent); color: var(--text); }
 }
-.tool-btn--search span { @media (max-width: 30rem) { @include visually-hidden; } }
+.tool-btn--search span, #print-page span { @media (max-width: 30rem) { @include visually-hidden; } }
 
 // JS-only controls are hidden until site.js marks the document
 .js-only { display: none; }
@@ -379,11 +379,16 @@ main { min-width: 0; }
 }
 
 // Print
+@page { size: A4; margin: 16mm 14mm; }
 @media print {
-  .site-header, .sidebar, .pager, .toc, .site-footer .footer-links, .skip-link, .zola-anchor { display: none !important; }
+  .site-header, .sidebar, .pager, .toc, .site-footer .footer-links, .skip-link, .zola-anchor, .age-gate, .age-notice { display: none !important; }
   .layout { display: block; padding: 0; }
   body { background: #fff; color: #000; font-size: 11pt; }
   a { color: #000; }
-  .prose a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
+  main, .prose { max-width: none; padding: 0; margin: 0; }
+  // only external links carry rel=noreferrer (config.toml markdown option)
+  .prose a[rel~="noreferrer"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
+  h2, h3 { break-after: avoid; }
+  table, .callout, figure { break-inside: avoid; }
   .license-box { border: 1px solid #000; }
 }

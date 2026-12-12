@@ -57,6 +57,10 @@
     });
   }
 
+  // ----- Save as PDF: browser print dialog ("Save as PDF" destination) -----
+  var printBtn = document.getElementById("print-page");
+  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+
   // ----- Font size -----
   var scale = parseFloat(getComputedStyle(root).getPropertyValue("--font-scale")) || 1;
   var live = document.createElement("div");
