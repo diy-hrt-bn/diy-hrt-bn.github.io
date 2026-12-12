@@ -42,6 +42,8 @@
   --radius: 10px;
   --measure: 70ch;
   --sidebar: 18rem;
+  // sidebar + gap + text column + side padding: centres the whole block, no empty gutters
+  --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem);
 }
 
 // Icons as CSS masks: ASCII-only markup, colour follows the text, never read aloud
@@ -128,7 +130,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
   border-bottom: 1px solid var(--border);
 }
 .site-header__inner {
-  max-width: 90rem; margin: 0 auto;
+  max-width: var(--page-width); margin: 0 auto;
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem;
   padding: 0.5rem 1rem;
 }
@@ -170,7 +172,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
 
 // ---------- Layout ----------
 .layout {
-  max-width: 90rem; margin: 0 auto;
+  max-width: var(--page-width); margin: 0 auto;
   display: grid; grid-template-columns: 1fr; gap: 2rem;
   padding: 1rem;
   @media (min-width: 62rem) {
