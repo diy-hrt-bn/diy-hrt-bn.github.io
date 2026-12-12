@@ -20,7 +20,7 @@ toc = true
 ট্রান্সফেমিনিন (<span lang="en">Transfeminine</span>)
 : জন্মের সময় পুরুষ হিসেবে চিহ্নিত, কিন্তু যাদের লিঙ্গ পরিচয় নারী বা নারীর কাছাকাছি - ট্রান্স নারী ও কিছু নন-বাইনারি মানুষ।
 
-DIY এইচআরটি (<span lang="en">Do-it-yourself HRT</span>)
+<span lang="en">DIY</span> এইচআরটি (<span lang="en">Do-it-yourself HRT</span>)
 : ডাক্তারের প্রেসক্রিপশন বা তত্ত্বাবধান ছাড়া নিজে নিজে হরমোন নেওয়া।
 
 ঝুঁকি কমানো (<span lang="en">Harm reduction</span>)
@@ -35,7 +35,7 @@ DIY এইচআরটি (<span lang="en">Do-it-yourself HRT</span>)
 : নারীদের প্রধান যৌন হরমোনের শ্রেণি। স্তন, নিতম্ব ও নারীসুলভ চর্বি বিন্যাসের জন্য দায়ী।
 
 ইস্ট্রাডিওল (<span lang="en">Estradiol, E2</span>)
-: শরীরের প্রধান প্রাকৃতিক ইস্ট্রোজেন; এইচআরটির মূল ওষুধ। ল্যাব রিপোর্টে "E2" লেখা থাকে।
+: শরীরের প্রধান প্রাকৃতিক ইস্ট্রোজেন; এইচআরটির মূল ওষুধ। ল্যাব রিপোর্টে "<span lang="en">E2</span>" লেখা থাকে।
 
 ইস্ট্রোন (<span lang="en">Estrone, E1</span>)
 : অপেক্ষাকৃত দুর্বল একটি ইস্ট্রোজেন; মুখে খাওয়া ইস্ট্রাডিওলের বড় অংশ শরীরে ইস্ট্রোনে রূপান্তরিত হয়।
@@ -87,7 +87,7 @@ DIY এইচআরটি (<span lang="en">Do-it-yourself HRT</span>)
 : জেল বা প্যাচ ত্বকে লাগানো।
 
 ইনজেকশন (<span lang="en">IM / SC injection</span>)
-: মাংসপেশিতে (*intramuscular*, IM) বা চামড়ার নিচে (*subcutaneous*, SC/SubQ)।
+: মাংসপেশিতে (*<span lang="en">intramuscular</span>*, <span lang="en">IM</span>) বা চামড়ার নিচে (*<span lang="en">subcutaneous</span>*, <span lang="en">SC/SubQ</span>)।
 
 প্যারেন্টেরাল (<span lang="en">Parenteral</span>)
 : মুখে খাওয়া ছাড়া অন্য যেকোনো পথ - ইনজেকশন, জেল, প্যাচ, জিভের নিচে ইত্যাদি।

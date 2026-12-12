@@ -29,7 +29,7 @@ changes = "'Monitoring' অংশ ও সংশ্লিষ্ট টেমপ�
 
 ## প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) বেশি হলে
 
-প্রোল্যাক্টিন **১০০ ng/mL**-এর বেশি হলে ইস্ট্রোজেন (<span lang="en">Estrogen</span>) বন্ধ করে ৬-৮ সপ্তাহ পর আবার পরীক্ষা করার নিয়ম। তখনও বেশি থাকলে প্রোল্যাক্টিনোমা আছে কি না দেখতে পিটুইটারি গ্রন্থির এমআরআই লাগে। নয়তো কম ডোজে ইস্ট্রোজেন আবার শুরু করা যায়। সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">Cyproterone acetate</span>) প্রোল্যাক্টিন বাড়ানোর সাথে বিশেষভাবে যুক্ত; বন্ধ করলে কমে। ইস্ট্রোজেন ও স্পিরোনোল্যাকটোনে (<span lang="en">Spironolactone</span>) সাধারণত বাড়ে না।
+প্রোল্যাক্টিন **১০০ <span lang="en">ng/mL</span>**-এর বেশি হলে ইস্ট্রোজেন (<span lang="en">Estrogen</span>) বন্ধ করে ৬-৮ সপ্তাহ পর আবার পরীক্ষা করার নিয়ম। তখনও বেশি থাকলে প্রোল্যাক্টিনোমা আছে কি না দেখতে পিটুইটারি গ্রন্থির এমআরআই লাগে। নয়তো কম ডোজে ইস্ট্রোজেন আবার শুরু করা যায়। সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">Cyproterone acetate</span>) প্রোল্যাক্টিন বাড়ানোর সাথে বিশেষভাবে যুক্ত; বন্ধ করলে কমে। ইস্ট্রোজেন ও স্পিরোনোল্যাকটোনে (<span lang="en">Spironolactone</span>) সাধারণত বাড়ে না।
 
 ## লক্ষ্যমাত্রা - বিভিন্ন সংস্থার পরামর্শ
 
@@ -39,23 +39,23 @@ changes = "'Monitoring' অংশ ও সংশ্লিষ্ট টেমপ�
 
 | সংস্থা | দেশ | ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) (মোট) | টেস্টোস্টেরন (<span lang="en">Testosterone</span>) (মোট) |
 |---|---|---|---|
-| <span lang="en">Endocrine Society</span> | যুক্তরাষ্ট্র | ১০০-২০০ pg/mL | <৫০ ng/dL |
-| <span lang="en">Fenway Health</span> | যুক্তরাষ্ট্র | ১০০-২০০ pg/mL | <৫৫ ng/dL |
-| <span lang="en">IPPF</span> | যুক্তরাজ্য | <২০০ pg/mL | ৩০-১০০ ng/dL |
-| এনএইচএস ফাউন্ডেশন ট্রাস্ট | যুক্তরাজ্য | ৫৫-১৬০ pg/mL | ৩০-৮৫ ng/dL |
-| <span lang="en">Royal College of Psychiatrists</span> | যুক্তরাজ্য | ৮০-১৪০ pg/mL | "স্বাভাবিক পুরুষ-পরিসরের অনেক নিচে" |
-| <span lang="en">Vancouver Coastal Health</span> | কানাডা | তথ্য নেই | <১.৫ nmol/L |
+| <span lang="en">Endocrine Society</span> | যুক্তরাষ্ট্র | ১০০-২০০ <span lang="en">pg/mL</span> | <৫০ <span lang="en">ng/dL</span> |
+| <span lang="en">Fenway Health</span> | যুক্তরাষ্ট্র | ১০০-২০০ <span lang="en">pg/mL</span> | <৫৫ <span lang="en">ng/dL</span> |
+| <span lang="en">IPPF</span> | যুক্তরাজ্য | <২০০ <span lang="en">pg/mL</span> | ৩০-১০০ <span lang="en">ng/dL</span> |
+| এনএইচএস ফাউন্ডেশন ট্রাস্ট | যুক্তরাজ্য | ৫৫-১৬০ <span lang="en">pg/mL</span> | ৩০-৮৫ <span lang="en">ng/dL</span> |
+| <span lang="en">Royal College of Psychiatrists</span> | যুক্তরাজ্য | ৮০-১৪০ <span lang="en">pg/mL</span> | "স্বাভাবিক পুরুষ-পরিসরের অনেক নিচে" |
+| <span lang="en">Vancouver Coastal Health</span> | কানাডা | তথ্য নেই | <১.৫ <span lang="en">nmol/L</span> |
 
-- **WPATH:** টেস্টোস্টেরন (<span lang="en">Testosterone</span>) নারীদের স্বাভাবিক পরিসরের ঊর্ধ্বসীমার নিচে এবং ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) প্রি-মেনোপজাল নারী-পরিসরে, তবে অতিরিক্ত উচ্চ মাত্রায় নয়।
-- **UCSF:** ট্রান্স মানুষের জন্য হরমোন মাত্রার ব্যাখ্যা এখনো প্রমাণ-ভিত্তিক নয়; স্থানীয় ল্যাবের রেফারেন্স রেঞ্জ ব্যবহার করুন।
-- **Callen-Lorde:** রুটিন হরমোন লেভেল পরীক্ষার ক্লিনিক্যাল উপযোগিতা সেখানে খরচের সাথে মেলে বলে তারা মনে করে না, তবে চিকিৎসকেরা প্রয়োজনে করতে পারেন।
+- **<span lang="en">WPATH</span>:** টেস্টোস্টেরন (<span lang="en">Testosterone</span>) নারীদের স্বাভাবিক পরিসরের ঊর্ধ্বসীমার নিচে এবং ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) প্রি-মেনোপজাল নারী-পরিসরে, তবে অতিরিক্ত উচ্চ মাত্রায় নয়।
+- **<span lang="en">UCSF</span>:** ট্রান্স মানুষের জন্য হরমোন মাত্রার ব্যাখ্যা এখনো প্রমাণ-ভিত্তিক নয়; স্থানীয় ল্যাবের রেফারেন্স রেঞ্জ ব্যবহার করুন।
+- **<span lang="en">Callen-Lorde</span>:** রুটিন হরমোন লেভেল পরীক্ষার ক্লিনিক্যাল উপযোগিতা সেখানে খরচের সাথে মেলে বলে তারা মনে করে না, তবে চিকিৎসকেরা প্রয়োজনে করতে পারেন।
 
 ## এককের পার্থক্য
 
-বাংলাদেশ, ভারত ও যুক্তরাষ্ট্রের ল্যাব ভিন্ন একক (*unit*) ব্যবহার করতে পারে। রিপোর্টের একক দেখে নিন:
+বাংলাদেশ, ভারত ও যুক্তরাষ্ট্রের ল্যাব ভিন্ন একক (*<span lang="en">unit</span>*) ব্যবহার করতে পারে। রিপোর্টের একক দেখে নিন:
 
 | হরমোন | সাধারণ একক | অন্য একক |
 |---|---|---|
-| ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) | pg/mL | pmol/L (১ pg/mL ~ ৩.৬৭ pmol/L) |
-| টেস্টোস্টেরন (<span lang="en">Testosterone</span>) | ng/dL | nmol/L (১ nmol/L ~ ২৮.৮ ng/dL) |
-| প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) | ng/mL | mIU/L (১ ng/mL ~ ২১.২ mIU/L) |
+| ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) | <span lang="en">pg/mL</span> | <span lang="en">pmol/L</span> (১ <span lang="en">pg/mL</span> ~ ৩.৬৭ <span lang="en">pmol/L</span>) |
+| টেস্টোস্টেরন (<span lang="en">Testosterone</span>) | <span lang="en">ng/dL</span> | <span lang="en">nmol/L</span> (১ <span lang="en">nmol/L</span> ~ ২৮.৮ <span lang="en">ng/dL</span>) |
+| প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) | <span lang="en">ng/mL</span> | <span lang="en">mIU/L</span> (১ <span lang="en">ng/mL</span> ~ ২১.২ <span lang="en">mIU/L</span>) |

@@ -5,7 +5,7 @@ weight = 5
 updated = 2026-12-12
 +++
 
-এইচআরটির **রেজিমেন** (*regimen*) মানে কোন ওষুধ কোন সমন্বয়ে নেওয়া হচ্ছে। সাধারণ গঠন: একটি ইস্ট্রোজেন (<span lang="en">Estrogen</span>), সঙ্গে প্রয়োজনে একটি অ্যান্টিঅ্যান্ড্রোজেন, কখনো একটি প্রোজেস্টোজেন (<span lang="en">Progestogen</span>)। প্রতিটি ওষুধ আলাদাভাবে জানতে দেখুন [ইস্ট্রোজেন](@/medications/estrogens.md), [অ্যান্টিঅ্যান্ড্রোজেন](@/medications/antiandrogens.md) ও [প্রোজেস্টোজেন](@/medications/progestogens.md)। এই পাতায় সমন্বয়গুলো পাশাপাশি তুলনা করা হয়েছে।
+এইচআরটির **রেজিমেন** (*<span lang="en">regimen</span>*) মানে কোন ওষুধ কোন সমন্বয়ে নেওয়া হচ্ছে। সাধারণ গঠন: একটি ইস্ট্রোজেন (<span lang="en">Estrogen</span>), সঙ্গে প্রয়োজনে একটি অ্যান্টিঅ্যান্ড্রোজেন, কখনো একটি প্রোজেস্টোজেন (<span lang="en">Progestogen</span>)। প্রতিটি ওষুধ আলাদাভাবে জানতে দেখুন [ইস্ট্রোজেন](@/medications/estrogens.md), [অ্যান্টিঅ্যান্ড্রোজেন](@/medications/antiandrogens.md) ও [প্রোজেস্টোজেন](@/medications/progestogens.md)। এই পাতায় সমন্বয়গুলো পাশাপাশি তুলনা করা হয়েছে।
 
 {% callout(type="warning", title="এখানে ডোজ বলা হয়নি") %}
 এই সাইটে কোনো ডোজ (মাত্রা) নেই। ভুল মাত্রায় ক্ষতি হতে পারে, আর সঠিক মাত্রা ব্যক্তিভেদে আলাদা। মাত্রা ঠিক হয় চিকিৎসক ও রক্ত পরীক্ষার ফল দেখে। আরও জানতে দেখুন [ওষুধ ও গ্রহণের পদ্ধতি](@/medications/_index.md)।
@@ -22,34 +22,34 @@ updated = 2026-12-12
 
 ## জন্মনিয়ন্ত্রণ বড়ি: বাংলাদেশে সবচেয়ে প্রচলিত, কিন্তু ঝুঁকিপূর্ণ
 
-বাংলাদেশে চিকিৎসক ছাড়া যাঁরা এইচআরটি করেন, তাঁদের অনেকেই **সংযুক্ত জন্মনিয়ন্ত্রণ বড়ি** (*combined oral contraceptive*) খান। কারণ এগুলো সহজে ও কম দামে পাওয়া যায়। আপনি যদি এখন এটা খেয়ে থাকেন, নিজেকে দোষ দেবেন না। সীমিত সুযোগে এটা অনেকের একমাত্র পথ। তবে ঝুঁকিটা জানা দরকার।
+বাংলাদেশে চিকিৎসক ছাড়া যাঁরা এইচআরটি করেন, তাঁদের অনেকেই **সংযুক্ত জন্মনিয়ন্ত্রণ বড়ি** (*<span lang="en">combined oral contraceptive</span>*) খান। কারণ এগুলো সহজে ও কম দামে পাওয়া যায়। আপনি যদি এখন এটা খেয়ে থাকেন, নিজেকে দোষ দেবেন না। সীমিত সুযোগে এটা অনেকের একমাত্র পথ। তবে ঝুঁকিটা জানা দরকার।
 
 {% callout(type="danger", title="মূল কথা: এই বড়িতে রক্ত জমাট বাঁধার ঝুঁকি অনেক বেশি") %}
-এই বড়িতে সাধারণত <span lang="en">ethinylestradiol</span> (ইথিনাইলইস্ট্রাডিওল, EE) নামের কৃত্রিম ইস্ট্রোজেন (<span lang="en">Estrogen</span>) থাকে। এটা লিভারের ওপর **প্রাকৃতিক ইস্ট্রাডিওলের (<span lang="en">Estradiol</span>) চেয়ে অনেক বেশি শক্তিশালী**। ফলে শিরায় রক্ত জমাট, স্ট্রোক ও হার্ট অ্যাটাকের ঝুঁকি বেশি। শরীর ভেঙে ফেলতে পারে না বলে এটা পথ বদলালেও (মুখে, ত্বকে) একইভাবে কাজ করে।
+এই বড়িতে সাধারণত <span lang="en">ethinylestradiol</span> (ইথিনাইলইস্ট্রাডিওল, <span lang="en">EE</span>) নামের কৃত্রিম ইস্ট্রোজেন (<span lang="en">Estrogen</span>) থাকে। এটা লিভারের ওপর **প্রাকৃতিক ইস্ট্রাডিওলের (<span lang="en">Estradiol</span>) চেয়ে অনেক বেশি শক্তিশালী**। ফলে শিরায় রক্ত জমাট, স্ট্রোক ও হার্ট অ্যাটাকের ঝুঁকি বেশি। শরীর ভেঙে ফেলতে পারে না বলে এটা পথ বদলালেও (মুখে, ত্বকে) একইভাবে কাজ করে।
 {% end %}
 
-**কেন ঝুঁকি বেশি।** ইথিনাইলইস্ট্রাডিওল শরীরে অনেকক্ষণ টিকে থাকে এবং লিভারে রক্ত জমাটের প্রোটিন বেশি তৈরি করায়। ট্রান্সফেমিনিন সায়েন্সের পর্যালোচনা অনুযায়ী আধুনিক কম-মাত্রার এই বড়িতেও সিস নারীদের জমাটের ঝুঁকি প্রায় ৪ গুণ হয়। ট্রান্স নারীদের পুরোনো একটি ডাচ গবেষণায় বেশি মাত্রার EE ও সাইপ্রোটেরন (<span lang="en">Cyproterone acetate</span>) একসাথে নিলে ঝুঁকি আরও অনেক বেশি পাওয়া গেছে। মনে রাখবেন, এসব তথ্য প্রধানত পর্যবেক্ষণভিত্তিক গবেষণা থেকে এসেছে।
+**কেন ঝুঁকি বেশি।** ইথিনাইলইস্ট্রাডিওল শরীরে অনেকক্ষণ টিকে থাকে এবং লিভারে রক্ত জমাটের প্রোটিন বেশি তৈরি করায়। ট্রান্সফেমিনিন সায়েন্সের পর্যালোচনা অনুযায়ী আধুনিক কম-মাত্রার এই বড়িতেও সিস নারীদের জমাটের ঝুঁকি প্রায় ৪ গুণ হয়। ট্রান্স নারীদের পুরোনো একটি ডাচ গবেষণায় বেশি মাত্রার <span lang="en">EE</span> ও সাইপ্রোটেরন (<span lang="en">Cyproterone acetate</span>) একসাথে নিলে ঝুঁকি আরও অনেক বেশি পাওয়া গেছে। মনে রাখবেন, এসব তথ্য প্রধানত পর্যবেক্ষণভিত্তিক গবেষণা থেকে এসেছে।
 
 **কাদের ঝুঁকি আরও বেশি:**
 
-- ধূমপায়ী (EE-র সাথে ধূমপান ঝুঁকি আরও বাড়ায়);
+- ধূমপায়ী (<span lang="en">EE</span>-র সাথে ধূমপান ঝুঁকি আরও বাড়ায়);
 - বয়স প্রায় ৩৫-৪০ বছরের বেশি;
-- অরার (*aura*, মাথাব্যথার আগে চোখে আলো-ঝলক) সহ মাইগ্রেন;
+- অরার (*<span lang="en">aura</span>*, মাথাব্যথার আগে চোখে আলো-ঝলক) সহ মাইগ্রেন;
 - স্থূলতা;
 - আগে রক্ত জমাট বাঁধার ইতিহাস, বা পরিবারে এমন ইতিহাস।
 
-**ল্যাব পরীক্ষায় ধরা পড়ে না।** মূল নির্দেশিকাগুলো EE নিতে নিষেধ করে। একটি কারণ হলো, EE নিলে সাধারণ ইস্ট্রাডিওল (<span lang="en">Estradiol</span>, E2) রক্ত পরীক্ষায় আপনার আসল ইস্ট্রোজেনের প্রভাব সঠিকভাবে মাপা যায় না। ফলে মাত্রা ঠিক আছে কি না, বোঝা কঠিন।
+**ল্যাব পরীক্ষায় ধরা পড়ে না।** মূল নির্দেশিকাগুলো <span lang="en">EE</span> নিতে নিষেধ করে। একটি কারণ হলো, <span lang="en">EE</span> নিলে সাধারণ ইস্ট্রাডিওল (<span lang="en">Estradiol</span>, <span lang="en">E2</span>) রক্ত পরীক্ষায় আপনার আসল ইস্ট্রোজেনের প্রভাব সঠিকভাবে মাপা যায় না। ফলে মাত্রা ঠিক আছে কি না, বোঝা কঠিন।
 
-**সাইপ্রোটেরনযুক্ত বড়ি।** কিছু বড়িতে EE-র সাথে সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">cyproterone acetate</span>, CPA) থাকে। এতে দুই ঝুঁকি একসাথে আসে: EE-র জমাট-ঝুঁকি এবং CPA-র ঝুঁকি (নিচে দেখুন)। এর মাত্রা আপনি ঠিক করতে পারেন না, কারণ বড়ির মাত্রা বাঁধা।
+**সাইপ্রোটেরনযুক্ত বড়ি।** কিছু বড়িতে <span lang="en">EE</span>-র সাথে সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">cyproterone acetate</span>, <span lang="en">CPA</span>) থাকে। এতে দুই ঝুঁকি একসাথে আসে: <span lang="en">EE</span>-র জমাট-ঝুঁকি এবং <span lang="en">CPA</span>-র ঝুঁকি (নিচে দেখুন)। এর মাত্রা আপনি ঠিক করতে পারেন না, কারণ বড়ির মাত্রা বাঁধা।
 
 **আপনার বড়ি কী, কীভাবে দেখবেন।** প্যাকেটের পেছনে উপাদানের তালিকা দেখুন।
 
 | প্যাকেটে লেখা | মানে |
 |---|---|
-| <span lang="en">Ethinylestradiol</span> বা <span lang="en">Ethinyl Estradiol</span> | কৃত্রিম EE। ঝুঁকি বেশি। |
+| <span lang="en">Ethinylestradiol</span> বা <span lang="en">Ethinyl Estradiol</span> | কৃত্রিম <span lang="en">EE</span>। ঝুঁকি বেশি। |
 | <span lang="en">Estradiol</span>, <span lang="en">Estradiol valerate</span> | প্রাকৃতিক ইস্ট্রাডিওল (বা তার এস্টার)। তুলনামূলক নিরাপদ। |
 
-**নিরাপদ দিকে যাওয়ার পথ।** প্রাকৃতিক (বায়োআইডেন্টিক্যাল) ইস্ট্রাডিওলে (<span lang="en">Estradiol</span>) যাওয়া সবচেয়ে ভালো। এটি বড়ি, জিভের নিচে, জেল বা প্যাচ, অথবা ইনজেকশনে পাওয়া যায়। ত্বকে লাগানো ও ইনজেকশনে জমাটের ঝুঁকি সাধারণত কম। এই বদলটি চিকিৎসক ও রক্ত পরীক্ষার সাহায্যে **পরিকল্পনা করে** করুন। কোনো পরিকল্পনা ছাড়া হঠাৎ সব বন্ধ করলে টেস্টোস্টেরন (<span lang="en">Testosterone</span>) আবার বাড়তে পারে এবং শরীর ও মন খারাপ লাগতে পারে। চিকিৎসকের কাছে পুরো সত্য বলা কঠিন হলে অন্তত রক্ত পরীক্ষার ফল নিয়ে যান। দেখুন [DIY এইচআরটি: ঝুঁকি কমানোর দৃষ্টিভঙ্গি](@/safety/diy.md)।
+**নিরাপদ দিকে যাওয়ার পথ।** প্রাকৃতিক (বায়োআইডেন্টিক্যাল) ইস্ট্রাডিওলে (<span lang="en">Estradiol</span>) যাওয়া সবচেয়ে ভালো। এটি বড়ি, জিভের নিচে, জেল বা প্যাচ, অথবা ইনজেকশনে পাওয়া যায়। ত্বকে লাগানো ও ইনজেকশনে জমাটের ঝুঁকি সাধারণত কম। এই বদলটি চিকিৎসক ও রক্ত পরীক্ষার সাহায্যে **পরিকল্পনা করে** করুন। কোনো পরিকল্পনা ছাড়া হঠাৎ সব বন্ধ করলে টেস্টোস্টেরন (<span lang="en">Testosterone</span>) আবার বাড়তে পারে এবং শরীর ও মন খারাপ লাগতে পারে। চিকিৎসকের কাছে পুরো সত্য বলা কঠিন হলে অন্তত রক্ত পরীক্ষার ফল নিয়ে যান। দেখুন [<span lang="en">DIY</span> এইচআরটি: ঝুঁকি কমানোর দৃষ্টিভঙ্গি](@/safety/diy.md)।
 
 ## ১. শুধু ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) (মনোথেরাপি)
 
@@ -65,7 +65,7 @@ updated = 2026-12-12
 - **প্রধান ঝুঁকি:**
   - রক্তে **পটাশিয়াম (<span lang="en">Potassium</span>) বেড়ে** যেতে পারে। কিডনির সমস্যা বা কিছু অন্য ওষুধ থাকলে ঝুঁকি বাড়ে।
   - ঘন ঘন প্রস্রাব, রক্তচাপ কমে মাথা ঘোরা।
-  - গরম আবহাওয়ায় বা ঘাম বেশি হলে **শরীরে পানির ঘাটতি** (*dehydration*) হতে পারে। তাই পর্যাপ্ত পানি খান।
+  - গরম আবহাওয়ায় বা ঘাম বেশি হলে **শরীরে পানির ঘাটতি** (*<span lang="en">dehydration</span>*) হতে পারে। তাই পর্যাপ্ত পানি খান।
 - **স্তনের বৃদ্ধি নিয়ে বিতর্ক:** কিছু লেখক (যেমন মডার্ন ট্রান্স হরমোনসের লেখক) মনে করেন, স্পিরোনোল্যাকটোন স্তনের বৃদ্ধি আটকাতে পারে এবং কর্টিসল (<span lang="en">Cortisol</span>) ও পেটের চর্বি বাড়াতে পারে। তাঁদের যুক্তি মূলত পর্যবেক্ষণ ও অভিজ্ঞতার ওপর দাঁড়িয়ে, নিয়ন্ত্রিত গবেষণার ওপর নয়। প্রমাণ এখনো অনিশ্চিত, তাই এটাকে চূড়ান্ত সত্য ধরবেন না।
 - **পরীক্ষা:** পটাশিয়াম, কিডনির কার্যকারিতা, রক্তচাপ, টেস্টোস্টেরন।
 
@@ -73,7 +73,7 @@ updated = 2026-12-12
 
 - **কার্যকারিতা:** শক্তিশালী। ইস্ট্রাডিওলের সাথে এটি টেস্টোস্টেরন (<span lang="en">Testosterone</span>) প্রায় পুরোপুরি কমাতে পারে। ট্রান্সফেমিনিন সায়েন্স বলছে, **কম মাত্রাই যথেষ্ট**; বেশি মাত্রায় টেস্টোস্টেরন বাড়তি কমে না, শুধু ঝুঁকি বাড়ে।
 - **প্রধান ঝুঁকি:**
-  - **মেনিনজিওমা** (*meningioma*, মস্তিষ্কের আবরণের সাধারণত নিরীহ টিউমার)। মাত্রা ও ব্যবহারের সময় যত বাড়ে, ঝুঁকি তত বাড়ে। এটি মাথাব্যথা, দৃষ্টির সমস্যা বা খিঁচুনি ঘটাতে পারে। ওষুধ বন্ধ করলে ঝুঁকি অনেক কমে। ইউরোপে এর ব্যবহারে বিধিনিষেধ আছে। বেশি বয়সে এবং পরিবারে বা নিজের এই টিউমারের ইতিহাস থাকলে এড়ানো ভালো।
+  - **মেনিনজিওমা** (*<span lang="en">meningioma</span>*, মস্তিষ্কের আবরণের সাধারণত নিরীহ টিউমার)। মাত্রা ও ব্যবহারের সময় যত বাড়ে, ঝুঁকি তত বাড়ে। এটি মাথাব্যথা, দৃষ্টির সমস্যা বা খিঁচুনি ঘটাতে পারে। ওষুধ বন্ধ করলে ঝুঁকি অনেক কমে। ইউরোপে এর ব্যবহারে বিধিনিষেধ আছে। বেশি বয়সে এবং পরিবারে বা নিজের এই টিউমারের ইতিহাস থাকলে এড়ানো ভালো।
   - বিষণ্নতা, ক্লান্তি, ওজন বাড়া।
   - প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) বৃদ্ধি।
   - লিভারের এনজাইম বাড়া। বিরল ক্ষেত্রে গুরুতর লিভারের ক্ষতি হয়।
@@ -91,7 +91,7 @@ updated = 2026-12-12
 
 - **এটা কী:** মস্তিষ্ক থেকে অণ্ডকোষে যাওয়া সংকেত বন্ধ করার ওষুধ (যেমন ইনজেকশন বা ইমপ্লান্ট)।
 - **কার্যকারিতা:** সবচেয়ে কার্যকর। টেস্টোস্টেরন (<span lang="en">Testosterone</span>) প্রায় অণ্ডকোষ অপসারণের সমান কমে। ইস্ট্রোজেনের (<span lang="en">Estrogen</span>) সাথে পার্শ্বপ্রতিক্রিয়া খুব কম।
-- **অসুবিধা:** **খুব দামি** এবং সব জায়গায় পাওয়া যায় না। শুরুতে সাময়িকভাবে হরমোন বাড়তে পারে (*flare*)। ইস্ট্রোজেন না দিলে মেনোপজের মতো উপসর্গ ও হাড় ক্ষয়ের ঝুঁকি হয়।
+- **অসুবিধা:** **খুব দামি** এবং সব জায়গায় পাওয়া যায় না। শুরুতে সাময়িকভাবে হরমোন বাড়তে পারে (*<span lang="en">flare</span>*)। ইস্ট্রোজেন না দিলে মেনোপজের মতো উপসর্গ ও হাড় ক্ষয়ের ঝুঁকি হয়।
 - **পরীক্ষা:** ইস্ট্রাডিওল, টেস্টোস্টেরন, দীর্ঘ ব্যবহারে হাড়ের স্বাস্থ্য।
 
 ## ৬. প্রোজেস্টেরন (<span lang="en">Progesterone</span>) যোগ করা
@@ -123,7 +123,7 @@ updated = 2026-12-12
 | + বাইক্যালুটামাইড (<span lang="en">Bicalutamide</span>) | কমায় না, প্রভাব আটকায় | লিভারের ক্ষতি | নিয়মিত লিভার পরীক্ষা |
 | + জিএনআরএইচ অ্যাগোনিস্ট (<span lang="en">GnRH agonist</span>) | সবচেয়ে ভালো | কম; খরচ বেশি | ইস্ট্রাডিওল (<span lang="en">Estradiol</span>), টেস্টোস্টেরন (<span lang="en">Testosterone</span>) |
 | + প্রোজেস্টেরন (<span lang="en">Progesterone</span>) | কমায় না | অনিশ্চিত উপকার, ঘুম ঘুম ভাব | বিশেষ কিছু নয় |
-| জন্মনিয়ন্ত্রণ বড়ি (EE) | অনিশ্চিত, মাপা কঠিন | **জমাট, স্ট্রোক, হৃদরোগ** | সাধারণ E2 পরীক্ষা ভরসাযোগ্য নয় |
+| জন্মনিয়ন্ত্রণ বড়ি (<span lang="en">EE</span>) | অনিশ্চিত, মাপা কঠিন | **জমাট, স্ট্রোক, হৃদরোগ** | সাধারণ <span lang="en">E2</span> পরীক্ষা ভরসাযোগ্য নয় |
 
 {% callout(type="danger", title="এই লক্ষণ দেখলে এখনই হাসপাতালে যান") %}
 - এক পায়ে ব্যথা বা ফোলা
@@ -138,12 +138,12 @@ updated = 2026-12-12
 
 এই পাতা আমাদের নিজের ভাষায় লেখা। নিচের লেখাগুলো ইংরেজিতে পড়া যায়।
 
-- Transfeminine Science: [Estrogens and Their Influences on Coagulation and Risk of Blood Clots](https://transfemscience.org/articles/estrogens-blood-clots/)
-- Transfeminine Science: [Recent Developments on Cyproterone Acetate and Meningioma Risk](https://transfemscience.org/articles/cpa-meningioma/)
-- Transfeminine Science: [Low Doses of Cyproterone Acetate Are Maximally Effective for Testosterone Suppression](https://transfemscience.org/articles/cpa-dosage/)
-- Transfeminine Science: [A Review of Studies on Spironolactone and Testosterone Suppression](https://transfemscience.org/articles/spiro-testosterone/)
-- Transfeminine Science: [Bicalutamide and its Adoption by the Medical Community](https://transfemscience.org/articles/bica-adoption/)
-- Transfeminine Science: [A Comprehensive Review of the Potential of Progestogens for Enhancing Breast Development](https://transfemscience.org/articles/progestogens-breast-dev/)
-- Transfeminine Science: [An Introduction to Hormone Therapy for Transfeminine People](https://transfemscience.org/articles/transfem-intro/)
-- Modern Trans Hormones (একজন লেখকের মত): [Water Retention, Effects of Estrogen Dominance and How to Beat Them](https://moderntranshormones.com/2022/10/05/23/42/16/water-retention-effects-of-estrogen-dominance-and-how-to-beat-them/)
-- Modern Trans Hormones (একজন লেখকের মত): [What's Wrong with Spironolactone?](https://moderntranshormones.com/2018/01/01/02/39/56/whats-wrong-with-spironolactone/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">Estrogens and Their Influences on Coagulation and Risk of Blood Clots</span>](https://transfemscience.org/articles/estrogens-blood-clots/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">Recent Developments on Cyproterone Acetate and Meningioma Risk</span>](https://transfemscience.org/articles/cpa-meningioma/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">Low Doses of Cyproterone Acetate Are Maximally Effective for Testosterone Suppression</span>](https://transfemscience.org/articles/cpa-dosage/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">A Review of Studies on Spironolactone and Testosterone Suppression</span>](https://transfemscience.org/articles/spiro-testosterone/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">Bicalutamide and its Adoption by the Medical Community</span>](https://transfemscience.org/articles/bica-adoption/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">A Comprehensive Review of the Potential of Progestogens for Enhancing Breast Development</span>](https://transfemscience.org/articles/progestogens-breast-dev/)
+- <span lang="en">Transfeminine Science</span>: [<span lang="en">An Introduction to Hormone Therapy for Transfeminine People</span>](https://transfemscience.org/articles/transfem-intro/)
+- <span lang="en">Modern Trans Hormones</span> (একজন লেখকের মত): [<span lang="en">Water Retention, Effects of Estrogen Dominance and How to Beat Them</span>](https://moderntranshormones.com/2022/10/05/23/42/16/water-retention-effects-of-estrogen-dominance-and-how-to-beat-them/)
+- <span lang="en">Modern Trans Hormones</span> (একজন লেখকের মত): [<span lang="en">What's Wrong with Spironolactone</span>?](https://moderntranshormones.com/2018/01/01/02/39/56/whats-wrong-with-spironolactone/)

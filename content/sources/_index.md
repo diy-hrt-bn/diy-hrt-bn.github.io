@@ -19,8 +19,8 @@ insert_anchor_links = "right"
 
 | উৎস | লাইসেন্স | আমরা যা করেছি |
 |---|---|---|
-| [Wikipedia: Feminizing hormone therapy](https://en.wikipedia.org/wiki/Feminizing_hormone_therapy) | <span lang="en">CC BY-SA 4.0</span> | অনুবাদ ও সংক্ষেপণ |
-| [Wikipedia: DIY transgender hormone therapy](https://en.wikipedia.org/wiki/DIY_transgender_hormone_therapy) | <span lang="en">CC BY-SA 4.0</span> | অনুবাদ ও সংক্ষেপণ |
+| [<span lang="en">Wikipedia</span>: <span lang="en">Feminizing hormone therapy</span>](https://en.wikipedia.org/wiki/Feminizing_hormone_therapy) | <span lang="en">CC BY-SA 4.0</span> | অনুবাদ ও সংক্ষেপণ |
+| [<span lang="en">Wikipedia</span>: <span lang="en">DIY transgender hormone therapy</span>](https://en.wikipedia.org/wiki/DIY_transgender_hormone_therapy) | <span lang="en">CC BY-SA 4.0</span> | অনুবাদ ও সংক্ষেপণ |
 
 ## যাদের লেখা সরাসরি অনুবাদ করা হয়নি
 

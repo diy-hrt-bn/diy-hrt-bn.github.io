@@ -44,7 +44,7 @@ changes = "কার্ডিওভাসকুলার, পরিপাকত�
 
 ## ওষুধের মিথস্ক্রিয়া
 
-ইস্ট্রাডিওল (<span lang="en">Estradiol</span>), সাইপ্রোটেরন (<span lang="en">Cyproterone acetate</span>) ও বাইক্যালুটামাইডের (<span lang="en">Bicalutamide</span>) মতো ওষুধ লিভারের এনজাইম CYP3A4 দিয়ে ভাঙে। তাই:
+ইস্ট্রাডিওল (<span lang="en">Estradiol</span>), সাইপ্রোটেরন (<span lang="en">Cyproterone acetate</span>) ও বাইক্যালুটামাইডের (<span lang="en">Bicalutamide</span>) মতো ওষুধ লিভারের এনজাইম <span lang="en">CYP3A4</span> দিয়ে ভাঙে। তাই:
 
 - **যা এনজাইম বাড়ায়** (কার্বামাজেপিন (<span lang="en">Carbamazepine</span>), ফেনোবারবিটাল (<span lang="en">Phenobarbital</span>), ফেনাইটয়িন (<span lang="en">Phenytoin</span>), রিফামপিসিন (<span lang="en">Rifampicin</span>), সেন্ট জনস ওয়ার্ট (<span lang="en">St John's wort</span>)) - হরমোনের মাত্রা কমে যেতে পারে।
 - **যা এনজাইম কমায়** (সিমেটিডিন (<span lang="en">Cimetidine</span>), ক্লোট্রিমাজোল (<span lang="en">Clotrimazole</span>), আঙুরের রস (<span lang="en">Grapefruit juice</span>), ইট্রাকোনাজল (<span lang="en">Itraconazole</span>), কিটোকোনাজল (<span lang="en">Ketoconazole</span>), রিটোনাভির (<span lang="en">Ritonavir</span>)) - হরমোনের মাত্রা বেড়ে যেতে পারে।

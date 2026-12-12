@@ -26,7 +26,7 @@ insert_anchor_links = "right"
 - [<span lang="en">UCSF Transgender Care Guidelines</span>](https://transcare.ucsf.edu/guidelines) - চিকিৎসকদের জন্য লেখা নির্দেশিকা। ভাষা: ইংরেজি। ২০১৬ সালের সংস্করণ, তাই কিছু অংশ পুরোনো হতে পারে।
 - [<span lang="en">The Gender Dysphoria Bible</span>](https://genderdysphoria.fyi/) - জেন্ডার ডিসফরিয়া ও ট্রানজিশন বোঝার একটি উন্মুক্ত গাইড। ভাষা: ইংরেজি।
 - [<span lang="en">Wikipedia: Feminizing hormone therapy</span>](https://en.wikipedia.org/wiki/Feminizing_hormone_therapy) - ওষুধ, প্রভাব ও ঝুঁকির সারসংক্ষেপ। ভাষা: ইংরেজি।
-- [<span lang="en">Wikipedia: DIY transgender hormone therapy</span>](https://en.wikipedia.org/wiki/DIY_transgender_hormone_therapy) - চিকিৎসক ছাড়া এইচআরটির ঝুঁকি নিয়ে লেখা। ভাষা: ইংরেজি। আমাদের [DIY এইচআরটি](@/safety/diy.md) পাতাও পড়ুন।
+- [<span lang="en">Wikipedia: DIY transgender hormone therapy</span>](https://en.wikipedia.org/wiki/DIY_transgender_hormone_therapy) - চিকিৎসক ছাড়া এইচআরটির ঝুঁকি নিয়ে লেখা। ভাষা: ইংরেজি। আমাদের [<span lang="en">DIY</span> এইচআরটি](@/safety/diy.md) পাতাও পড়ুন।
 - [<span lang="en">MTF Trans Hormonal Therapy (Modern Trans Hormones)</span>](https://moderntranshormones.com/articles/) - একজন লেখকের ব্লগ, ট্রান্স নারীদের এইচআরটি নিয়ে। ভাষা: ইংরেজি। এটি একজনের মত। কিছু লেখায় ওষুধ কেনা ও নিজে ইনজেকশন নেওয়ার কথা আছে। সেসব নিজে করার আগে চিকিৎসকের পরামর্শ নিন।
 - [<span lang="en">DIY HRT Directory</span>](https://diyhrt.info/) - চিকিৎসকের সহায়তা না পেলে ঝুঁকি কমানোর তথ্য। ভাষা: ইংরেজি। এতে উৎস উল্লেখ কম। এটি চিকিৎসা পরামর্শ নয়। এই সাইটের অন্য সাইটের লিংক আমরা যাচাই করিনি।
 
@@ -67,7 +67,7 @@ insert_anchor_links = "right"
 
 ## টুল
 
-- [<span lang="en">Hormone Concentration Unit Conversion</span>](https://transfemscience.org/misc/hormone-conc-unit-conv/) - রক্ত পরীক্ষার ইউনিট (যেমন pg/mL ও pmol/L) বদলানোর টুল। ভাষা: ইংরেজি। আমাদের [রক্ত পরীক্ষা](@/bloodwork/monitoring.md) পাতাও দেখুন।
+- [<span lang="en">Hormone Concentration Unit Conversion</span>](https://transfemscience.org/misc/hormone-conc-unit-conv/) - রক্ত পরীক্ষার ইউনিট (যেমন <span lang="en">pg/mL</span> ও <span lang="en">pmol/L</span>) বদলানোর টুল। ভাষা: ইংরেজি। আমাদের [রক্ত পরীক্ষা](@/bloodwork/monitoring.md) পাতাও দেখুন।
 
 ## স্থানীয় সহায়তা
 
