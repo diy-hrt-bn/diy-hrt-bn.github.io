@@ -42,6 +42,7 @@
   --radius: 10px;
   --measure: 70ch;
   --sidebar: 18rem;
+  --toc: 15rem;
   // sidebar + gap + text column + side padding: centres the whole block, no empty gutters
   --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem);
 }
@@ -81,6 +82,8 @@ $icon-arrow-right: "M5 12h14M13 6l6 6-6 6";
 *, *::before, *::after { box-sizing: border-box; }
 html {
   font-size: calc(106.25% * var(--font-scale)); // ~17px base, Bangla needs a bit more
+  @media (min-width: 100rem) { font-size: calc(112.5% * var(--font-scale)); }
+  @media (min-width: 120rem) { font-size: calc(118.75% * var(--font-scale)); }
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-padding-top: 5rem;
@@ -259,6 +262,25 @@ main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto
   h2 { font-size: 1rem; margin: 0 0 0.5rem; border: 0; padding: 0; }
   ol { margin: 0; padding-left: 1.25rem; }
   li { margin: 0.15rem 0; }
+}
+
+// Wide screens: "on this page" becomes a sticky right column next to the text
+@media screen and (min-width: 80rem) {
+  :root { --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem + var(--toc) + 3rem); }
+  main { max-width: none; }
+  .prose.has-toc {
+    max-width: none;
+    display: grid; grid-template-columns: minmax(0, var(--measure)) var(--toc); column-gap: 3rem;
+    grid-template-areas: "head head" "body toc";
+  }
+  .has-toc > .article-header { grid-area: head; }
+  .has-toc > .page-content { grid-area: body; min-width: 0; }
+  .has-toc > .toc {
+    grid-area: toc; align-self: start; position: sticky; top: 5rem;
+    max-height: calc(100vh - 6rem); overflow-y: auto;
+    margin: 0; padding: 0 0 0 1rem; background: none; border: 0; border-left: 1px solid var(--border); border-radius: 0;
+    font-size: 0.9rem;
+  }
 }
 
 // Breadcrumbs
