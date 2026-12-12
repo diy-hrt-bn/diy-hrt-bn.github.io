@@ -264,22 +264,31 @@ main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto
   li { margin: 0.15rem 0; }
 }
 
-// Wide screens: "on this page" becomes a sticky right column next to the text
+// Wide screens: wider text and a sticky "on this page" card in a right column
 @media screen and (min-width: 80rem) {
-  :root { --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem + var(--toc) + 3rem); }
+  :root {
+    --measure: 110ch;
+    --toc: clamp(14rem, 22vw, 30rem);
+    --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem + var(--toc) + 3rem);
+  }
   main { max-width: none; }
   .prose.has-toc {
     max-width: none;
-    display: grid; grid-template-columns: minmax(0, var(--measure)) var(--toc); column-gap: 3rem;
+    display: grid; grid-template-columns: minmax(0, var(--measure)) minmax(14rem, max-content); column-gap: 3rem;
     grid-template-areas: "head head" "body toc";
   }
   .has-toc > .article-header { grid-area: head; }
   .has-toc > .page-content { grid-area: body; min-width: 0; }
   .has-toc > .toc {
     grid-area: toc; align-self: start; position: sticky; top: 5rem;
-    max-height: calc(100vh - 6rem); overflow-y: auto;
-    margin: 0; padding: 0 0 0 1rem; background: none; border: 0; border-left: 1px solid var(--border); border-radius: 0;
-    font-size: 0.9rem;
+    max-width: var(--toc); max-height: calc(100vh - 6rem); overflow-y: auto;
+    margin: 0; padding: 0.9rem 1rem; font-size: 0.9rem;
+    ol ol { padding-left: 0.75rem; }
+    ol { list-style: none; padding-left: 0; }
+    li { margin: 0; padding: 0.2rem 0 0.2rem 0.6rem; border-left: 3px solid transparent; }
+    a { text-decoration: none; color: var(--text-muted); &:hover { color: var(--accent); } }
+    a[aria-current] { color: var(--accent); font-weight: 700; }
+    li:has(> a[aria-current]) { border-left-color: var(--accent); }
   }
 }
 

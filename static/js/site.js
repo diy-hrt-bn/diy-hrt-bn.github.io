@@ -72,6 +72,28 @@
   var printBtn = document.getElementById("print-page");
   if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 
+  // ----- On-this-page: mark the section currently in view -----
+  var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a[href^='#']"));
+  var tocTargets = tocLinks.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });
+
+  /** Sets aria-current on the TOC link of the last heading scrolled past. */
+  function markCurrentSection() {
+    var current = 0;
+    tocTargets.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 120) current = i; });
+    tocLinks.forEach(function (a, i) {
+      if (i === current) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+    });
+  }
+  if (tocLinks.length) {
+    var tocTicking = false;
+    window.addEventListener("scroll", function () {
+      if (tocTicking) return;
+      tocTicking = true;
+      window.requestAnimationFrame(function () { markCurrentSection(); tocTicking = false; });
+    }, { passive: true });
+    markCurrentSection();
+  }
+
   // ----- Font size -----
   var scale = parseFloat(getComputedStyle(root).getPropertyValue("--font-scale")) || 1;
   document.querySelectorAll("[data-font]").forEach(function (btn) {
