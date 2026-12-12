@@ -4,7 +4,7 @@ description = "প্রয়োজনীয় ল্যাব পরীক্
 weight = 1
 updated = 2026-12-12
 [extra]
-source_title = "Feminizing hormone therapy — Monitoring"
+source_title = "Feminizing hormone therapy - Monitoring"
 source_url = "https://en.wikipedia.org/w/index.php?title=Feminizing_hormone_therapy&oldid=1385963771#Monitoring"
 source_author = "Wikipedia contributors"
 source_license = "CC-BY-SA-4.0"
@@ -29,9 +29,9 @@ changes = "'Monitoring' অংশ ও সংশ্লিষ্ট টেমপ�
 
 ## প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) বেশি হলে
 
-প্রোল্যাক্টিন **১০০ ng/mL**-এর বেশি হলে ইস্ট্রোজেন (<span lang="en">Estrogen</span>) বন্ধ করে ৬–৮ সপ্তাহ পর আবার পরীক্ষা করার নিয়ম। তখনও বেশি থাকলে প্রোল্যাক্টিনোমা আছে কি না দেখতে পিটুইটারি গ্রন্থির এমআরআই লাগে। নয়তো কম ডোজে ইস্ট্রোজেন আবার শুরু করা যায়। সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">Cyproterone acetate</span>) প্রোল্যাক্টিন বাড়ানোর সাথে বিশেষভাবে যুক্ত; বন্ধ করলে কমে। ইস্ট্রোজেন ও স্পিরোনোল্যাকটোনে (<span lang="en">Spironolactone</span>) সাধারণত বাড়ে না।
+প্রোল্যাক্টিন **১০০ ng/mL**-এর বেশি হলে ইস্ট্রোজেন (<span lang="en">Estrogen</span>) বন্ধ করে ৬-৮ সপ্তাহ পর আবার পরীক্ষা করার নিয়ম। তখনও বেশি থাকলে প্রোল্যাক্টিনোমা আছে কি না দেখতে পিটুইটারি গ্রন্থির এমআরআই লাগে। নয়তো কম ডোজে ইস্ট্রোজেন আবার শুরু করা যায়। সাইপ্রোটেরন অ্যাসিটেট (<span lang="en">Cyproterone acetate</span>) প্রোল্যাক্টিন বাড়ানোর সাথে বিশেষভাবে যুক্ত; বন্ধ করলে কমে। ইস্ট্রোজেন ও স্পিরোনোল্যাকটোনে (<span lang="en">Spironolactone</span>) সাধারণত বাড়ে না।
 
-## লক্ষ্যমাত্রা — বিভিন্ন সংস্থার পরামর্শ
+## লক্ষ্যমাত্রা - বিভিন্ন সংস্থার পরামর্শ
 
 {% callout(type="info", title="এগুলো সবাই একমত নয়") %}
 নিচের সারণিতে বোঝা যাচ্ছে বিভিন্ন সংস্থা ভিন্ন লক্ষ্যমাত্রা দেয়। প্রমাণ-ভিত্তিক "একমাত্র সঠিক" পরিসর নেই। ইস্ট্রাডিওলের (<span lang="en">Estradiol</span>) লক্ষ্যমাত্রা শুধু ইস্ট্রাডিওল (বা এর এস্টার) নেওয়ার ক্ষেত্রে প্রযোজ্য, কৃত্রিম ইস্ট্রোজেনের (<span lang="en">Estrogen</span>) জন্য নয়।
@@ -39,11 +39,11 @@ changes = "'Monitoring' অংশ ও সংশ্লিষ্ট টেমপ�
 
 | সংস্থা | দেশ | ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) (মোট) | টেস্টোস্টেরন (<span lang="en">Testosterone</span>) (মোট) |
 |---|---|---|---|
-| <span lang="en">Endocrine Society</span> | যুক্তরাষ্ট্র | ১০০–২০০ pg/mL | <৫০ ng/dL |
-| <span lang="en">Fenway Health</span> | যুক্তরাষ্ট্র | ১০০–২০০ pg/mL | <৫৫ ng/dL |
-| <span lang="en">IPPF</span> | যুক্তরাজ্য | <২০০ pg/mL | ৩০–১০০ ng/dL |
-| এনএইচএস ফাউন্ডেশন ট্রাস্ট | যুক্তরাজ্য | ৫৫–১৬০ pg/mL | ৩০–৮৫ ng/dL |
-| <span lang="en">Royal College of Psychiatrists</span> | যুক্তরাজ্য | ৮০–১৪০ pg/mL | "স্বাভাবিক পুরুষ-পরিসরের অনেক নিচে" |
+| <span lang="en">Endocrine Society</span> | যুক্তরাষ্ট্র | ১০০-২০০ pg/mL | <৫০ ng/dL |
+| <span lang="en">Fenway Health</span> | যুক্তরাষ্ট্র | ১০০-২০০ pg/mL | <৫৫ ng/dL |
+| <span lang="en">IPPF</span> | যুক্তরাজ্য | <২০০ pg/mL | ৩০-১০০ ng/dL |
+| এনএইচএস ফাউন্ডেশন ট্রাস্ট | যুক্তরাজ্য | ৫৫-১৬০ pg/mL | ৩০-৮৫ ng/dL |
+| <span lang="en">Royal College of Psychiatrists</span> | যুক্তরাজ্য | ৮০-১৪০ pg/mL | "স্বাভাবিক পুরুষ-পরিসরের অনেক নিচে" |
 | <span lang="en">Vancouver Coastal Health</span> | কানাডা | তথ্য নেই | <১.৫ nmol/L |
 
 - **WPATH:** টেস্টোস্টেরন (<span lang="en">Testosterone</span>) নারীদের স্বাভাবিক পরিসরের ঊর্ধ্বসীমার নিচে এবং ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) প্রি-মেনোপজাল নারী-পরিসরে, তবে অতিরিক্ত উচ্চ মাত্রায় নয়।
@@ -56,6 +56,6 @@ changes = "'Monitoring' অংশ ও সংশ্লিষ্ট টেমপ�
 
 | হরমোন | সাধারণ একক | অন্য একক |
 |---|---|---|
-| ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) | pg/mL | pmol/L (১ pg/mL ≈ ৩.৬৭ pmol/L) |
-| টেস্টোস্টেরন (<span lang="en">Testosterone</span>) | ng/dL | nmol/L (১ nmol/L ≈ ২৮.৮ ng/dL) |
-| প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) | ng/mL | mIU/L (১ ng/mL ≈ ২১.২ mIU/L) |
+| ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) | pg/mL | pmol/L (১ pg/mL ~ ৩.৬৭ pmol/L) |
+| টেস্টোস্টেরন (<span lang="en">Testosterone</span>) | ng/dL | nmol/L (১ nmol/L ~ ২৮.৮ ng/dL) |
+| প্রোল্যাক্টিন (<span lang="en">Prolactin</span>) | ng/mL | mIU/L (১ ng/mL ~ ২১.২ mIU/L) |

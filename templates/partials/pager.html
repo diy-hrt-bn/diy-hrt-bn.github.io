@@ -25,13 +25,13 @@
 <nav class="pager" aria-label="অধ্যায় নেভিগেশন">
   {%- if prev_url %}
   <a class="pager__link pager__link--prev" href="{{ prev_url }}" rel="prev">
-    <span class="pager__label">← {{ trans(key="prev", lang=lang) }}</span>
+    <span class="pager__label">{{ trans(key="prev", lang=lang) }}</span>
     <span class="pager__title">{{ prev_title }}</span>
   </a>
   {%- endif %}
   {%- if next_url %}
   <a class="pager__link pager__link--next" href="{{ next_url }}" rel="next">
-    <span class="pager__label">{{ trans(key="next", lang=lang) }} →</span>
+    <span class="pager__label">{{ trans(key="next", lang=lang) }}</span>
     <span class="pager__title">{{ next_title }}</span>
   </a>
   {%- endif %}

@@ -1,6 +1,6 @@
 +++
 title = "হরমোন নেওয়ার পথ: ধাপে ধাপে"
-description = "মুখে, জিভের নিচে, জেল, প্যাচ ও ইনজেকশন — প্রতিটি পথে কীভাবে নেবেন, সুবিধা, ঝুঁকি ও ব্যবহারিক পরামর্শ।"
+description = "মুখে, জিভের নিচে, জেল, প্যাচ ও ইনজেকশন - প্রতিটি পথে কীভাবে নেবেন, সুবিধা, ঝুঁকি ও ব্যবহারিক পরামর্শ।"
 weight = 4
 updated = 2026-12-12
 +++
@@ -22,7 +22,7 @@ updated = 2026-12-12
 
 **সুবিধা:** সহজ, ব্যথাহীন, ওষুধ পাওয়া সহজ।
 
-**অসুবিধা ও ঝুঁকি:** মুখে খাওয়া ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) লিভারে বেশি প্রভাব ফেলে। [ঝুঁকি ও পার্শ্বপ্রতিক্রিয়া](@/safety/risks.md) পাতা অনুযায়ী এর লিভারের প্রভাব অন্য পথের ৪–৫ গুণ, তাই **রক্ত জমাট বাঁধার ঝুঁকি বেশি**। রক্তে মাত্রা তুলনামূলক কম থাকে, ফলে টেস্টোস্টেরন (<span lang="en">Testosterone</span>) কমানো কঠিন হতে পারে। শোষণ ব্যক্তিভেদে আলাদা।
+**অসুবিধা ও ঝুঁকি:** মুখে খাওয়া ইস্ট্রাডিওল (<span lang="en">Estradiol</span>) লিভারে বেশি প্রভাব ফেলে। [ঝুঁকি ও পার্শ্বপ্রতিক্রিয়া](@/safety/risks.md) পাতা অনুযায়ী এর লিভারের প্রভাব অন্য পথের ৪-৫ গুণ, তাই **রক্ত জমাট বাঁধার ঝুঁকি বেশি**। রক্তে মাত্রা তুলনামূলক কম থাকে, ফলে টেস্টোস্টেরন (<span lang="en">Testosterone</span>) কমানো কঠিন হতে পারে। শোষণ ব্যক্তিভেদে আলাদা।
 
 **পরামর্শ:** জন্মনিয়ন্ত্রণ বড়ি (ইথিনাইলইস্ট্রাডিওল (<span lang="en">Ethinylestradiol</span>)) নেবেন না। ধূমপান করলে ঝুঁকি আরও বাড়ে।
 
@@ -67,19 +67,19 @@ updated = 2026-12-12
 **কীভাবে নেবেন**
 1. পরিষ্কার, শুকনো, লোমহীন ও অক্ষত ত্বকে লাগান। তেল বা লোশন থাকলে লাগবে না।
 2. মোড়ক খুলে লাগিয়ে কয়েক সেকেন্ড হাতে চেপে ধরুন।
-3. প্রতিবার **জায়গা বদলান** — একই জায়গায় বারবার নয়। আগের জায়গায় কিছুদিন বিরতি দিন।
+3. প্রতিবার **জায়গা বদলান** - একই জায়গায় বারবার নয়। আগের জায়গায় কিছুদিন বিরতি দিন।
 4. নির্দেশিকা অনুযায়ী নির্ধারিত দিনে প্যাচ বদলান। কোনো প্যাচ সপ্তাহে একবার, কোনোটা সপ্তাহে দুবার বদলাতে হয়।
 5. ব্যবহৃত প্যাচ আঠালো দিক ভাঁজ করে ফেলুন; শিশু ও পোষা প্রাণীর নাগালের বাইরে রাখুন।
 
 **সুবিধা:** স্থির মাত্রা; ক্লট-ঝুঁকি কম; দৈনিক মনে রাখতে হয় না।
 
-**অসুবিধা ও ঝুঁকি:** **গরম ও আর্দ্র আবহাওয়ায় (যেমন বাংলাদেশ বা পশ্চিমবঙ্গের গ্রীষ্ম-বর্ষায়) ঘাম ও আর্দ্রতায় প্যাচ খুলে যেতে পারে।** ত্বকে চুলকানি, লালভাব বা র‍্যাশ হতে পারে। দৃশ্যমান বলে গোপনীয়তার অসুবিধা হতে পারে।
+**অসুবিধা ও ঝুঁকি:** **গরম ও আর্দ্র আবহাওয়ায় (যেমন বাংলাদেশ বা পশ্চিমবঙ্গের গ্রীষ্ম-বর্ষায়) ঘাম ও আর্দ্রতায় প্যাচ খুলে যেতে পারে।** ত্বকে চুলকানি, লালভাব বা ফুসকুড়ি হতে পারে। দৃশ্যমান বলে গোপনীয়তার অসুবিধা হতে পারে।
 
 **পরামর্শ:** কোমরের ভাঁজ বা ঘষা লাগে এমন জায়গা এড়ান। গোসলের পর ত্বক ভালো করে শুকিয়ে লাগান। খুলে গেলে নির্দেশিকা দেখুন; নতুন প্যাচ লাগানো লাগতে পারে। প্যাচ কাটবেন না, চিকিৎসক না বললে।
 
 ## ইনজেকশন (*injection*)
 
-ইস্ট্রাডিওলের (<span lang="en">Estradiol</span>) এস্টার — ভ্যালেরেট (<span lang="en">Estradiol valerate</span>), সাইপিওনেট (<span lang="en">Estradiol cypionate</span>), এনান্থেট (<span lang="en">Estradiol enanthate</span>) — তেলে মেশানো থাকে। এগুলো ইনজেকশনের জায়গা থেকে ধীরে ধীরে রক্তে মেশে। **কোন এস্টার কত দিন কাজ করে তা আলাদা**, তাই কতদিন পর পর নেবেন তা এস্টার ও চিকিৎসকের পরামর্শের ওপর নির্ভর করে।
+ইস্ট্রাডিওলের (<span lang="en">Estradiol</span>) এস্টার - ভ্যালেরেট (<span lang="en">Estradiol valerate</span>), সাইপিওনেট (<span lang="en">Estradiol cypionate</span>), এনান্থেট (<span lang="en">Estradiol enanthate</span>) - তেলে মেশানো থাকে। এগুলো ইনজেকশনের জায়গা থেকে ধীরে ধীরে রক্তে মেশে। **কোন এস্টার কত দিন কাজ করে তা আলাদা**, তাই কতদিন পর পর নেবেন তা এস্টার ও চিকিৎসকের পরামর্শের ওপর নির্ভর করে।
 
 {% callout(type="danger", title="প্রথমে হাতে-কলমে শিখুন") %}
 ইনজেকশন বইয়ে বা ভিডিওতে দেখে শেখা নিরাপদ নয়। প্রথমবার নেওয়ার আগে **নার্স, চিকিৎসক বা প্রশিক্ষিত স্বাস্থ্যকর্মীর কাছে সামনাসামনি শিখুন।** নিচের অংশ শুধু সাধারণ ধারণা।
@@ -141,9 +141,9 @@ updated = 2026-12-12
 
 ## আরও পড়ুন
 
-- <span lang="en">Transfeminine Science — A Comparison of Oral and Transdermal Estradiol in Transfeminine Hormone Therapy</span>: <https://transfemscience.org/articles/oral-vs-transdermal-e2/>
-- <span lang="en">Transfeminine Science — An Exploration of Sublingual Estradiol as an Alternative to Oral Estradiol in Transfeminine People</span>: <https://transfemscience.org/articles/sublingual-e2-transfem/>
-- <span lang="en">Transfeminine Science — An Informal Meta-Analysis of Estradiol Curves with Injectable Estradiol Preparations</span>: <https://transfemscience.org/articles/injectable-e2-meta-analysis/>
-- <span lang="en">Transfeminine Science — Injectable Aqueous Suspensions of Sex Hormones and How Depot Injectables Work</span>: <https://transfemscience.org/articles/aqueous-suspensions/>
-- <span lang="en">Wikipedia — Pharmacokinetics of estradiol</span>: <https://en.wikipedia.org/wiki/Pharmacokinetics_of_estradiol>
-- <span lang="en">Wikipedia — Feminizing hormone therapy</span>: <https://en.wikipedia.org/wiki/Feminizing_hormone_therapy>
+- <span lang="en">Transfeminine Science - A Comparison of Oral and Transdermal Estradiol in Transfeminine Hormone Therapy</span>: <https://transfemscience.org/articles/oral-vs-transdermal-e2/>
+- <span lang="en">Transfeminine Science - An Exploration of Sublingual Estradiol as an Alternative to Oral Estradiol in Transfeminine People</span>: <https://transfemscience.org/articles/sublingual-e2-transfem/>
+- <span lang="en">Transfeminine Science - An Informal Meta-Analysis of Estradiol Curves with Injectable Estradiol Preparations</span>: <https://transfemscience.org/articles/injectable-e2-meta-analysis/>
+- <span lang="en">Transfeminine Science - Injectable Aqueous Suspensions of Sex Hormones and How Depot Injectables Work</span>: <https://transfemscience.org/articles/aqueous-suspensions/>
+- <span lang="en">Wikipedia - Pharmacokinetics of estradiol</span>: <https://en.wikipedia.org/wiki/Pharmacokinetics_of_estradiol>
+- <span lang="en">Wikipedia - Feminizing hormone therapy</span>: <https://en.wikipedia.org/wiki/Feminizing_hormone_therapy>

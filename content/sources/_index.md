@@ -13,7 +13,7 @@ insert_anchor_links = "right"
 | থিম ও কোড | <span lang="en">MIT</span> |
 | ফন্ট (<span lang="en">Noto Sans Bengali</span>) | <span lang="en">SIL OFL 1.1</span> |
 
-আপনি লেখা কপি, শেয়ার ও পরিবর্তন করতে পারেন (বাণিজ্যিক ব্যবহারসহ) — শর্ত: উৎস উল্লেখ করুন, লাইসেন্সের লিংক দিন, পরিবর্তন করলে জানান এবং একই লাইসেন্সে প্রকাশ করুন।
+আপনি লেখা কপি, শেয়ার ও পরিবর্তন করতে পারেন (বাণিজ্যিক ব্যবহারসহ) - শর্ত: উৎস উল্লেখ করুন, লাইসেন্সের লিংক দিন, পরিবর্তন করলে জানান এবং একই লাইসেন্সে প্রকাশ করুন।
 
 ## উৎস
 
@@ -26,9 +26,9 @@ insert_anchor_links = "right"
 
 কিছু চমৎকার উৎসের লাইসেন্স অনুবাদের অনুমতি দেয় না। আমরা সেগুলো থেকে অনুবাদ করিনি, তবে পাঠকদের পড়ার জন্য সুপারিশ করছি:
 
-- [<span lang="en">Transfeminine Science</span>](https://transfemscience.org/) — ডোজ ও গবেষণার বিস্তারিত বিশ্লেষণ।
-- [<span lang="en">WPATH Standards of Care 8</span>](https://www.wpath.org/soc8) — আন্তর্জাতিক চিকিৎসা নির্দেশিকা।
-- [<span lang="en">UCSF Transgender Care</span>](https://transcare.ucsf.edu/) — চিকিৎসা নির্দেশিকা।
+- [<span lang="en">Transfeminine Science</span>](https://transfemscience.org/) - ডোজ ও গবেষণার বিস্তারিত বিশ্লেষণ।
+- [<span lang="en">WPATH Standards of Care 8</span>](https://www.wpath.org/soc8) - আন্তর্জাতিক চিকিৎসা নির্দেশিকা।
+- [<span lang="en">UCSF Transgender Care</span>](https://transcare.ucsf.edu/) - চিকিৎসা নির্দেশিকা।
 
 ## অনুবাদ ও সংশোধন
 

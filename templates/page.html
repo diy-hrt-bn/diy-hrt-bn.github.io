@@ -7,7 +7,7 @@
     {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
     <p class="meta" data-pagefind-ignore>
       {{ trans(key="reading_time", lang=lang) }} {{ page.reading_time | default(value=1) }} {{ trans(key="minutes", lang=lang) }}
-      {%- if page.updated %} · {{ trans(key="updated", lang=lang) }}: <time datetime="{{ page.updated }}">{{ page.updated }}</time>{% endif %}
+      {%- if page.updated %} | {{ trans(key="updated", lang=lang) }}: <time datetime="{{ page.updated }}">{{ page.updated }}</time>{% endif %}
     </p>
   </header>
 

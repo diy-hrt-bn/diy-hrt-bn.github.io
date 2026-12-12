@@ -1,4 +1,4 @@
-// DIY হরমোন — accessible theme (WCAG 2.2 AA+)
+// DIY হরমোন - accessible theme (WCAG 2.2 AA+)
 // Bangla-first typography, light/dark, no external requests.
 
 @font-face { font-family: "Noto Sans Bengali"; font-style: normal; font-weight: 400; font-display: swap;
@@ -43,6 +43,19 @@
   --measure: 70ch;
   --sidebar: 18rem;
 }
+
+// Icons as CSS masks: ASCII-only markup, colour follows the text, never read aloud
+@mixin mask-icon($path) {
+  $svg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='#{$path}'/%3E%3C/svg%3E";
+  content: ""; display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em;
+  background: currentColor;
+  -webkit-mask: url($svg) center / contain no-repeat;
+  mask: url($svg) center / contain no-repeat;
+}
+$icon-menu: "M4 6h16M4 12h16M4 18h16";
+$icon-close: "M6 6l12 12M18 6 6 18";
+$icon-arrow-left: "M19 12H5M11 6l-6 6 6 6";
+$icon-arrow-right: "M5 12h14M13 6l6 6-6 6";
 
 @mixin dark {
   --bg: #16131a;
@@ -148,9 +161,9 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
     background: var(--bg-soft); cursor: pointer; font-weight: 600;
     list-style: none;
     &::-webkit-details-marker { display: none; }
-    &::before { content: "☰"; content: "☰" / ""; margin-right: 0.5rem; } // empty alt text: icon is not spoken
+    &::before { @include mask-icon($icon-menu); margin-right: 0.5rem; }
   }
-  &[open] summary::before { content: "✕"; content: "✕" / ""; }
+  &[open] summary::before { @include mask-icon($icon-close); }
   nav { padding: 0.5rem 0 1rem; max-height: 70vh; overflow-y: auto; }
   @media (min-width: 62rem) { display: none; }
 }
@@ -174,7 +187,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
     padding-right: 0.5rem; border-right: 1px solid var(--border);
   }
 }
-main { min-width: 0; }
+main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto; }
 .prose { max-width: var(--measure); }
 
 // ---------- Navigation list ----------
@@ -248,7 +261,7 @@ main { min-width: 0; }
 
 // Breadcrumbs
 .breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem; margin: 0 0 0.5rem; padding: 0; font-size: 0.9rem; color: var(--text-muted); }
-.breadcrumbs li + li::before { content: "›"; content: "›" / ""; margin-right: 0.35rem; }
+.breadcrumbs li + li::before { content: "/"; content: "/" / ""; margin-right: 0.35rem; }
 
 // License box
 .license-box {
@@ -274,6 +287,9 @@ main { min-width: 0; }
   &--next { text-align: right; grid-column: -2; }
 }
 .pager__label { font-size: 0.85rem; color: var(--text-muted); }
+.pager__link--prev .pager__label::before { @include mask-icon($icon-arrow-left); margin-right: 0.3em; }
+.pager__link--next .pager__label::after { @include mask-icon($icon-arrow-right); margin-left: 0.3em; }
+.btn--next::after { @include mask-icon($icon-arrow-right); margin-left: 0.4em; }
 .pager__title { font-weight: 700; color: var(--accent); }
 
 // Cards

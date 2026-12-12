@@ -1,4 +1,4 @@
-// DIY হরমোন — progressive enhancement only. Site is fully usable without this file.
+// DIY হরমোন - progressive enhancement only. Site is fully usable without this file.
 (function () {
   "use strict";
   var root = document.documentElement;

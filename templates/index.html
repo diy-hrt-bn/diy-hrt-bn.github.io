@@ -4,7 +4,7 @@
   <h1>{{ section.title }}</h1>
   {% if section.description %}<p class="lede">{{ section.description }}</p>{% endif %}
   <p class="hero__actions">
-    <a class="btn btn--primary" href="{{ get_url(path='@/start/_index.md') }}">এখান থেকে শুরু করুন →</a>
+    <a class="btn btn--primary btn--next" href="{{ get_url(path='@/start/_index.md') }}">এখান থেকে শুরু করুন</a>
     <a class="btn" href="{{ get_url(path='@/search.md') }}">{{ trans(key="search", lang=lang) }}</a>
   </p>
 </div>
