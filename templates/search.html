@@ -31,7 +31,9 @@ window.addEventListener("DOMContentLoaded", function () {
     input.id = input.id || "site-search-input";
     var lab = document.createElement("label");
     lab.htmlFor = input.id; lab.textContent = "এই সাইটে খুঁজুন"; lab.className = "search-label";
-    input.parentNode.insertBefore(lab, input);
+    // Outside the form: Pagefind positions its icon and clear button from the form top
+    var form = input.form || input.parentNode;
+    form.parentNode.insertBefore(lab, form);
     input.setAttribute("aria-label", "এই সাইটে খুঁজুন");
   }
   // Pagefind's result count is not a live region; mirror it so screen readers hear it
