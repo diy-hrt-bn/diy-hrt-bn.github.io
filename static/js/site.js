@@ -6,6 +6,12 @@
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
+  var live = document.createElement("div");
+  live.className = "visually-hidden"; live.setAttribute("aria-live", "polite");
+  document.body.appendChild(live);
+  /** Speaks a message to screen readers through the polite live region. */
+  function announce(msg) { live.textContent = msg; }
+
   // ----- Esc closes the open mobile menu -----
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
@@ -28,6 +34,9 @@
       store("ageConsent", "1");
       root.classList.remove("age-pending");
       if (gate.close) gate.close(); else gate.removeAttribute("open");
+      // start screen readers at the content, not at the top of the document
+      var main = document.getElementById("main");
+      if (main) main.focus();
     });
     // Esc / Android Back must not dismiss the gate without consent
     gate.addEventListener("cancel", function (e) { e.preventDefault(); });
@@ -53,7 +62,7 @@
     themeBtn.addEventListener("click", function () {
       var order = ["auto", "dark", "light"];
       var next = order[(order.indexOf(root.dataset.theme) + 1) % order.length];
-      applyTheme(next); store("theme", next);
+      applyTheme(next); store("theme", next); announce(labels[next]);
     });
   }
 
@@ -63,16 +72,13 @@
 
   // ----- Font size -----
   var scale = parseFloat(getComputedStyle(root).getPropertyValue("--font-scale")) || 1;
-  var live = document.createElement("div");
-  live.className = "visually-hidden"; live.setAttribute("aria-live", "polite");
-  document.body.appendChild(live);
   document.querySelectorAll("[data-font]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var step = parseInt(btn.getAttribute("data-font"), 10) * 0.1;
       scale = Math.min(1.6, Math.max(0.8, Math.round((scale + step) * 10) / 10));
       root.style.setProperty("--font-scale", scale);
       store("fontScale", scale);
-      live.textContent = "লেখার আকার " + Math.round(scale * 100) + "%";
+      announce("লেখার আকার " + Math.round(scale * 100) + "%");
     });
   });
 })();
