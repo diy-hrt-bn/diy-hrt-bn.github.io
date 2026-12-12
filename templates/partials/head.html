@@ -40,6 +40,6 @@
 <link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
 
 <!-- Early theme apply and age-gate flag (avoid flash); site fully works without JS -->
-<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem("theme");if(t)r.dataset.theme=t;var f=localStorage.getItem("fontScale");if(f)r.style.setProperty("--font-scale",f)}catch(e){}try{if(localStorage.getItem("ageConsent")!=="1")r.classList.add("age-pending")}catch(e){r.classList.add("age-pending")}})()</script>
+<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem("theme");if(t)r.dataset.theme=t;var f=localStorage.getItem("fontScale");if(f)r.style.setProperty("--font-scale",f)}catch(e){}try{if(localStorage.getItem("ageConsent")!=="1")r.classList.add("age-pending")}catch(e){r.classList.add("age-pending")}try{if(localStorage.getItem("sidebar")==="hidden")r.classList.add("sidebar-hidden")}catch(e){}})()</script>
 
 {% include "partials/jsonld.html" %}

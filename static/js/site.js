@@ -72,6 +72,45 @@
   var printBtn = document.getElementById("print-page");
   if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 
+  // ----- Sidebar: collapsible sections, only the current one open -----
+  document.querySelectorAll(".nav-section").forEach(function (li, i) {
+    var list = li.querySelector(":scope > ol");
+    var link = li.querySelector(":scope > a");
+    if (!list || !link) return;
+    var open = li.classList.contains("is-current");
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "nav-toggle";
+    list.id = list.id || "nav-sub-" + i;
+    btn.setAttribute("aria-controls", list.id);
+    btn.setAttribute("aria-label", link.textContent.trim() + ": অধ্যায়গুলো");
+    /** Opens or closes one section's page list. */
+    function setOpen(state) { btn.setAttribute("aria-expanded", String(state)); list.hidden = !state; }
+    btn.addEventListener("click", function () { setOpen(list.hidden); });
+    setOpen(open);
+    li.insertBefore(btn, list);
+  });
+
+  // ----- Sidebar: hide/show on desktop, remembered in localStorage -----
+  var sidebarBtn = document.getElementById("sidebar-toggle");
+
+  /** Applies the hidden/shown sidebar state to the page and the button. */
+  function applySidebar(hidden) {
+    root.classList.toggle("sidebar-hidden", hidden);
+    var label = sidebarBtn.getAttribute(hidden ? "data-label-show" : "data-label-hide");
+    sidebarBtn.setAttribute("aria-expanded", String(!hidden));
+    sidebarBtn.setAttribute("aria-label", label);
+    sidebarBtn.title = label;
+  }
+  if (sidebarBtn) {
+    applySidebar(root.classList.contains("sidebar-hidden"));
+    sidebarBtn.addEventListener("click", function () {
+      var hidden = !root.classList.contains("sidebar-hidden");
+      applySidebar(hidden);
+      store("sidebar", hidden ? "hidden" : "shown");
+    });
+  }
+
   // ----- On-this-page: mark the section currently in view -----
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll(".toc a[href^='#']"));
   var tocTargets = tocLinks.map(function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))); });

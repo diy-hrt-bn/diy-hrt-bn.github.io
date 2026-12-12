@@ -44,7 +44,8 @@
   --sidebar: 18rem;
   --toc: 15rem;
   // sidebar + gap + text column + side padding: centres the whole block, no empty gutters
-  --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem);
+  --sidebar-space: calc(var(--sidebar) + 2rem);
+  --page-width: calc(var(--sidebar-space) + var(--measure) + 3rem);
 }
 
 // Icons as CSS masks: ASCII-only markup, colour follows the text, never read aloud
@@ -59,6 +60,8 @@ $icon-menu: "M4 6h16M4 12h16M4 18h16";
 $icon-close: "M6 6l12 12M18 6 6 18";
 $icon-arrow-left: "M19 12H5M11 6l-6 6 6 6";
 $icon-arrow-right: "M5 12h14M13 6l6 6-6 6";
+$icon-chevron-down: "M6 9l6 6 6-6";
+$icon-chevrons-left: "M11 17l-5-5 5-5M18 17l-5-5 5-5";
 
 @mixin dark {
   --bg: #16131a;
@@ -206,6 +209,18 @@ main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto
   &[aria-current="page"] { background: var(--accent); color: var(--accent-contrast); font-weight: 700; }
 }
 .nav-section > a { font-weight: 700; }
+// collapsible sections (site.js adds the toggles; without JS all stay open)
+.nav-section { position: relative; }
+.nav-section:has(> .nav-toggle) > a { padding-right: 2.4rem; }
+.nav-toggle {
+  position: absolute; top: 0.2rem; right: 0.1rem; width: 2rem; height: 2rem;
+  display: grid; place-items: center; padding: 0;
+  background: none; border: 0; border-radius: 8px; color: var(--text-muted); cursor: pointer;
+  &::before { @include mask-icon($icon-chevron-down); transition: transform 0.15s; }
+  &[aria-expanded="true"]::before { transform: rotate(180deg); }
+  &:hover { background: var(--bg-soft); color: var(--text); }
+}
+@media (prefers-reduced-motion: reduce) { .nav-toggle::before { transition: none; } }
 .nav-section ol { margin-left: 1.9rem; border-left: 2px solid var(--border); padding-left: 0.25rem; }
 .nav-section ol a { font-size: 0.95rem; color: var(--text-muted); }
 .nav-num {
@@ -269,7 +284,7 @@ main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto
   :root {
     --measure: 110ch;
     --toc: clamp(14rem, 22vw, 30rem);
-    --page-width: calc(var(--sidebar) + 2rem + var(--measure) + 3rem + var(--toc) + 3rem);
+    --page-width: calc(var(--sidebar-space) + var(--measure) + 3rem + var(--toc) + 3rem);
   }
   main { max-width: none; }
   .prose.has-toc {
@@ -440,4 +455,25 @@ main { min-width: 0; width: 100%; max-width: var(--measure); margin-inline: auto
   h2, h3 { break-after: avoid; }
   table, .callout, figure { break-inside: avoid; }
   .license-box { border: 1px solid #000; }
+}
+
+// Desktop: the sidebar collapses to a slim rail (toggle at its top); content takes the space
+.sidebar__head { display: none; }
+.js .sidebar__head {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+  margin-bottom: 0.5rem; padding-left: 0.6rem;
+  color: var(--text-muted); font-size: 0.9rem; font-weight: 600;
+}
+.sidebar-toggle {
+  flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0;
+  background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
+  &::before { @include mask-icon($icon-chevrons-left); }
+  &[aria-expanded="false"]::before { transform: rotate(180deg); }
+  &:hover { border-color: var(--accent); }
+}
+@media screen and (min-width: 62rem) {
+  :root.sidebar-hidden { --sidebar: 2.25rem; }
+  .sidebar-hidden .sidebar { padding-right: 0; border-right: 0; overflow: visible; }
+  .sidebar-hidden .sidebar__list, .sidebar-hidden .sidebar__title { display: none; }
+  .sidebar-hidden .sidebar__head { padding-left: 0; }
 }
