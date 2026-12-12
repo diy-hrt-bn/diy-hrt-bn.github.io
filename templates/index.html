@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero">
+  <h1>{{ section.title }}</h1>
+  {% if section.description %}<p class="lede">{{ section.description }}</p>{% endif %}
+  <p class="hero__actions">
+    <a class="btn btn--primary" href="{{ get_url(path='@/start/_index.md') }}">এখান থেকে শুরু করুন →</a>
+    <a class="btn" href="{{ get_url(path='@/search.md') }}">{{ trans(key="search", lang=lang) }}</a>
+  </p>
+</div>
+
+<div class="prose" data-pagefind-body>
+  {{ section.content | safe }}
+</div>
+
+<h2 id="roadmap" class="roadmap-title">পড়ার ধাপসমূহ</h2>
+<ol class="roadmap">
+  {%- for sp in section.subsections -%}
+  {%- set s = get_section(path=sp) -%}
+  {%- if not s.extra.hide_in_nav -%}
+  <li class="roadmap__item">
+    <a class="roadmap__link" href="{{ s.permalink }}">
+      <span class="roadmap__num" aria-hidden="true">{{ loop.index }}</span>
+      <span class="roadmap__body">
+        <span class="roadmap__title">{{ s.title }}</span>
+        {% if s.description %}<span class="roadmap__desc">{{ s.description }}</span>{% endif %}
+      </span>
+    </a>
+  </li>
+  {%- endif -%}
+  {%- endfor -%}
+</ol>
+{% endblock content %}

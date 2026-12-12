@@ -1,0 +1,27 @@
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="{{ get_url(path='@/_index.md') }}">
+      <svg class="brand__mark" aria-hidden="true" viewBox="0 0 64 64" width="32" height="32"><g transform="translate(2 -1)" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="34" r="9"/><path d="M24 43v6"/><rect x="11" y="49" width="26" height="12" rx="6"/><path d="M24 49v12"/><path d="M24 49h7a6 6 0 0 1 0 12h-7z" fill="currentColor"/><path d="M17.6 27.6 10 20M13.5 16.5l-7 7"/><g transform="translate(24 34) rotate(-45)"><path d="M9 0h4M13-6.5v13"/><rect x="13" y="-4.5" width="15" height="9" rx="1"/><path d="M28 0h8" stroke-width="3"/></g></g></svg>
+      <span>{{ config.extra.site_short }}</span>
+    </a>
+
+    <div class="tools" role="group" aria-label="সাইট সেটিংস">
+      <a class="tool-btn tool-btn--search" href="{{ get_url(path='@/search.md') }}">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span>{{ trans(key="search", lang=lang) }}</span>
+      </a>
+      <button type="button" class="tool-btn js-only" data-font="-1" aria-label="অ− {{ trans(key='font_smaller', lang=lang) }}">অ−</button>
+      <button type="button" class="tool-btn js-only" data-font="1" aria-label="অ+ {{ trans(key='font_larger', lang=lang) }}">অ+</button>
+      <button type="button" class="tool-btn js-only" id="theme-toggle" aria-label="{{ trans(key='theme', lang=lang) }}">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="currentColor"/></svg>
+      </button>
+    </div>
+
+    <details class="mobile-menu">
+      <summary>{{ trans(key="menu", lang=lang) }}</summary>
+      <nav aria-label="{{ trans(key='menu', lang=lang) }} (মোবাইল)">
+        {% include "partials/nav.html" %}
+      </nav>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,39 @@
+{#- Flat reading order across the site: section -> its pages -> next section ... -#}
+{%- set root = get_section(path="_index.md") -%}
+{%- set_global found = false -%}
+{%- set_global last_path = "" -%}
+{%- set_global last_title = "" -%}
+{%- set_global last_url = "" -%}
+{%- set_global prev_title = "" -%}
+{%- set_global prev_url = "" -%}
+{%- set_global next_title = "" -%}
+{%- set_global next_url = "" -%}
+{%- for sp in root.subsections -%}
+  {%- set s = get_section(path=sp) -%}
+  {%- if not s.extra.hide_in_nav -%}
+    {%- if found and not next_url -%}{%- set_global next_title = s.title -%}{%- set_global next_url = s.permalink -%}{%- endif -%}
+    {%- if s.path == current_path -%}{%- set_global found = true -%}{%- set_global prev_title = last_title -%}{%- set_global prev_url = last_url -%}{%- endif -%}
+    {%- set_global last_title = s.title -%}{%- set_global last_url = s.permalink -%}
+    {%- for p in s.pages -%}
+      {%- if found and not next_url -%}{%- set_global next_title = p.title -%}{%- set_global next_url = p.permalink -%}{%- endif -%}
+      {%- if p.path == current_path -%}{%- set_global found = true -%}{%- set_global prev_title = last_title -%}{%- set_global prev_url = last_url -%}{%- endif -%}
+      {%- set_global last_title = p.title -%}{%- set_global last_url = p.permalink -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if prev_url or next_url -%}
+<nav class="pager" aria-label="অধ্যায় নেভিগেশন">
+  {%- if prev_url %}
+  <a class="pager__link pager__link--prev" href="{{ prev_url }}" rel="prev">
+    <span class="pager__label">← {{ trans(key="prev", lang=lang) }}</span>
+    <span class="pager__title">{{ prev_title }}</span>
+  </a>
+  {%- endif %}
+  {%- if next_url %}
+  <a class="pager__link pager__link--next" href="{{ next_url }}" rel="next">
+    <span class="pager__label">{{ trans(key="next", lang=lang) }} →</span>
+    <span class="pager__title">{{ next_title }}</span>
+  </a>
+  {%- endif %}
+</nav>
+{%- endif -%}

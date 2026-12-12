@@ -1,0 +1,17 @@
+# DIY হরমোন
+
+> Bangla-language, openly licensed (CC BY-SA 4.0) information on transfeminine hormone therapy (HRT) and harm reduction. Translated from Wikipedia (CC BY-SA 4.0) plus original Bangla text. Informational only, not medical advice.
+
+## Reading order
+- [শুরু করার আগে](/start/): disclaimer, privacy, glossary
+- [জেন্ডার ও ট্রানজিশন](/gender/): gender basics, gender dysphoria, step-by-step transition
+- [মৌলিক ধারণা](/basics/): what HRT is, effects
+- [ওষুধ](/medications/): estrogens, antiandrogens, progestogens, routes (oral, sublingual, transdermal, injection), regimens compared (incl. why birth control pills are risky)
+- [ঝুঁকি ও নিরাপত্তা](/safety/): risks, DIY harm reduction
+- [রক্ত পরীক্ষা](/bloodwork/): monitoring, target ranges, units
+- [স্থানীয় প্রেক্ষাপট](/local/): Bangladesh and West Bengal notes
+- [আরও সহায়তা ও রিসোর্স](/resources/): external guides, forums, Reddit, helplines
+- [তথ্যসূত্র ও লাইসেন্স](/sources/): sources and licenses
+
+## Licensing
+Text: CC BY-SA 4.0 (attribute, link license, share alike). Code: MIT.

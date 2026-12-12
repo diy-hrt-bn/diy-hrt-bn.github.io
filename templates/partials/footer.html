@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="disclaimer"><strong>সতর্কতা:</strong> {{ trans(key="disclaimer", lang=lang) }}</p>
+    <ul class="footer-links">
+      <li><a href="{{ get_url(path='@/sources/_index.md') }}">তথ্যসূত্র ও লাইসেন্স</a></li>
+      <li><a href="{{ get_url(path='@/start/privacy.md') }}">গোপনীয়তা</a></li>
+      <li><a href="{{ get_url(path='atom.xml', trailing_slash=false) }}">ফিড</a></li>
+      {% if config.extra.repo_url %}<li><a href="{{ config.extra.repo_url }}">সোর্স কোড</a></li>{% endif %}
+    </ul>
+    <p class="small">
+      লেখা: <a rel="license" href="{{ config.extra.licenses['CC-BY-SA-4.0'].url }}"><span lang="en">CC BY-SA 4.0</span></a>
+      (কিছু পাতায় ভিন্ন লাইসেন্স — পাতার নিচে দেখুন) · কোড: <span lang="en">MIT</span> ·
+      কোনো ট্র্যাকার, কুকি বা বাইরের স্ক্রিপ্ট নেই।
+    </p>
+  </div>
+</footer>

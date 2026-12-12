@@ -1,0 +1,11 @@
+{%- if page.ancestors | length > 0 -%}
+<nav class="breadcrumbs" aria-label="অবস্থান">
+  <ol>
+    {%- for anc in page.ancestors -%}
+    {%- set s = get_section(path=anc, metadata_only=true) -%}
+    <li><a href="{{ s.permalink }}">{% if loop.first %}{{ trans(key="home", lang=lang) }}{% else %}{{ s.title }}{% endif %}</a></li>
+    {%- endfor -%}
+    <li><span aria-current="page">{{ page.title }}</span></li>
+  </ol>
+</nav>
+{%- endif -%}

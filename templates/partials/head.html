@@ -1,0 +1,45 @@
+{%- if page -%}
+  {%- set p_title = page.title ~ " | " ~ config.title -%}
+  {%- set p_desc = page.description | default(value=config.description) -%}
+  {%- set p_url = page.permalink -%}
+{%- elif section -%}
+  {%- if section.path == "/" -%}
+    {%- set p_title = config.title ~ " — বাংলায় ট্রান্স স্বাস্থ্য ও হরমোন গাইড" -%}
+  {%- else -%}
+    {%- set p_title = section.title ~ " | " ~ config.title -%}
+  {%- endif -%}
+  {%- set p_desc = section.description | default(value=config.description) -%}
+  {%- set p_url = section.permalink -%}
+{%- else -%}
+  {%- set p_title = config.title -%}
+  {%- set p_desc = config.description -%}
+  {%- set p_url = config.base_url -%}
+{%- endif -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ p_title }}</title>
+<meta name="description" content="{{ p_desc }}">
+<link rel="canonical" href="{{ p_url | safe }}">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#7a3e6e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1720" media="(prefers-color-scheme: dark)">
+<link rel="license" href="{{ config.extra.licenses[config.extra.default_license].url }}">
+
+<!-- Open Graph -->
+<meta property="og:type" content="{% if page %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ p_title }}">
+<meta property="og:description" content="{{ p_desc }}">
+<meta property="og:url" content="{{ p_url | safe }}">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:site_name" content="{{ config.title }}">
+
+<link rel="preload" href="{{ get_url(path='fonts/noto-sans-bengali-bengali-400.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ get_url(path='style.css', cachebust=true) }}">
+<link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='atom.xml', trailing_slash=false) }}">
+<link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
+
+<!-- Early theme apply and age-gate flag (avoid flash); site fully works without JS -->
+<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem("theme");if(t)r.dataset.theme=t;var f=localStorage.getItem("fontScale");if(f)r.style.setProperty("--font-scale",f)}catch(e){}try{if(localStorage.getItem("ageConsent")!=="1")r.classList.add("age-pending")}catch(e){r.classList.add("age-pending")}})()</script>
+
+{% include "partials/jsonld.html" %}

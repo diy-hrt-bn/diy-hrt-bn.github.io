@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="prose">
+  <h1>{{ page.title }}</h1>
+  {{ page.content | safe }}
+  <div id="search" class="search-box"></div>
+  <noscript><p>খোঁজার সুবিধা ব্যবহার করতে জাভাস্ক্রিপ্ট প্রয়োজন। জাভাস্ক্রিপ্ট ছাড়াও বাম পাশের সূচিপত্র থেকে সব অধ্যায় পড়া যাবে।</p></noscript>
+</article>
+<link rel="stylesheet" href="{{ get_url(path='pagefind/pagefind-ui.css') }}">
+<script src="{{ get_url(path='pagefind/pagefind-ui.js') }}"></script>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  if (typeof PagefindUI === "undefined") return;
+  var wrap = document.getElementById("search");
+  new PagefindUI({
+    element: "#search", showSubResults: true, showImages: false, resetStyles: false,
+    translations: {
+      placeholder: "এখানে লিখুন (যেমন: ইস্ট্রাডিওল, রক্ত পরীক্ষা)",
+      clear_search: "মুছুন", load_more: "আরও ফলাফল",
+      search_label: "এই সাইটে খুঁজুন",
+      zero_results: "[SEARCH_TERM] — কোনো ফলাফল পাওয়া যায়নি",
+      many_results: "[SEARCH_TERM] — [COUNT]টি ফলাফল",
+      one_result: "[SEARCH_TERM] — ১টি ফলাফল",
+      searching: "[SEARCH_TERM] খোঁজা হচ্ছে…"
+    }
+  });
+  // Give Pagefind's input a real visible label (WCAG 1.3.1 / 3.3.2)
+  var input = wrap.querySelector("input");
+  if (input) {
+    input.id = input.id || "site-search-input";
+    var lab = document.createElement("label");
+    lab.htmlFor = input.id; lab.textContent = "এই সাইটে খুঁজুন"; lab.className = "search-label";
+    input.parentNode.insertBefore(lab, input);
+    input.setAttribute("aria-label", "এই সাইটে খুঁজুন");
+  }
+});
+</script>
+{% endblock content %}

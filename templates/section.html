@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+{% if section.ancestors | length > 0 %}
+<nav class="breadcrumbs" aria-label="অবস্থান"><ol>
+  {%- for anc in section.ancestors -%}{%- set s = get_section(path=anc, metadata_only=true) -%}
+  <li><a href="{{ s.permalink }}">{% if loop.first %}{{ trans(key="home", lang=lang) }}{% else %}{{ s.title }}{% endif %}</a></li>
+  {%- endfor -%}
+  <li><span aria-current="page">{{ section.title }}</span></li>
+</ol></nav>
+{% endif %}
+<article class="prose" data-pagefind-body>
+  <header class="article-header">
+    <h1>{{ section.title }}</h1>
+    {% if section.description %}<p class="lede">{{ section.description }}</p>{% endif %}
+  </header>
+  {{ section.content | safe }}
+
+  {% if section.pages %}
+  <h2 id="chapters">এই অংশের অধ্যায়সমূহ</h2>
+  <ol class="card-list">
+    {% for p in section.pages %}
+    <li class="card">
+      <a class="card__link" href="{{ p.permalink }}"><span class="card__title">{{ p.title }}</span></a>
+      {% if p.description %}<p class="card__desc">{{ p.description }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+</article>
+<div data-pagefind-ignore>
+{% if section.extra.source_url %}{% set item = section %}{% include "partials/license.html" %}{% endif %}
+{% include "partials/pager.html" %}
+</div>
+{% endblock content %}

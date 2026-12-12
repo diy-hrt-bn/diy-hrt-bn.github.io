@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}" dir="ltr" data-theme="auto">
+<head>
+  {% include "partials/head.html" %}
+</head>
+<body>
+  {% include "partials/age-gate.html" %}
+  <a class="skip-link" href="#main">{{ trans(key="skip", lang=lang) }}</a>
+
+  {% include "partials/header.html" %}
+
+  <div class="layout">
+    {% block sidebar %}
+    <nav class="sidebar" id="site-nav" aria-label="{{ trans(key='menu', lang=lang) }}">
+      {% include "partials/nav.html" %}
+    </nav>
+    {% endblock sidebar %}
+
+    <main id="main" tabindex="-1">
+      {% block content %}{% endblock content %}
+    </main>
+  </div>
+
+  {% include "partials/footer.html" %}
+  <script src="{{ get_url(path='js/site.js') }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<noscript>
+  <p class="age-notice" data-pagefind-ignore="all">
+    {{ trans(key="age_adults_only", lang=lang) }} {{ trans(key="age_not_medical", lang=lang) }}
+    <a href="{{ get_url(path='@/start/disclaimer.md') }}">{{ trans(key="age_disclaimer_link", lang=lang) }}</a>
+  </p>
+</noscript>
+
+<dialog class="age-gate" id="age-gate" aria-labelledby="age-gate-title" aria-describedby="age-gate-desc" data-pagefind-ignore="all">
+  <h2 id="age-gate-title">{{ trans(key="age_title", lang=lang) }}</h2>
+  <div id="age-gate-desc">
+    <p><strong>{{ trans(key="age_adults_only", lang=lang) }}</strong></p>
+    <p>{{ trans(key="age_topics", lang=lang) }}</p>
+    <p>
+      {{ trans(key="age_not_medical", lang=lang) }}
+      <a href="{{ get_url(path='@/start/disclaimer.md') }}">{{ trans(key="age_disclaimer_link", lang=lang) }}</a>
+    </p>
+    <p>{{ trans(key="age_storage", lang=lang) }}</p>
+    <p>{{ trans(key="age_minor", lang=lang) }}</p>
+  </div>
+  <div class="age-gate__actions">
+    <button type="button" class="btn btn--primary" id="age-accept">{{ trans(key="age_accept", lang=lang) }}</button>
+  </div>
+</dialog>

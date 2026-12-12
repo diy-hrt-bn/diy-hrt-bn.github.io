@@ -1,0 +1,5 @@
+{#- Usage: {% callout(type="warning", title="...") %} markdown {% end %}  types: info | warning | danger -#}
+<div class="callout callout--{{ type | default(value='info') }}" role="note">
+  {%- if title %}<p class="callout__title">{{ title }}</p>{% endif %}
+  {{ body | markdown | safe }}
+</div>

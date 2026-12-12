@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+{% include "partials/breadcrumbs.html" %}
+<article class="prose" data-pagefind-body>
+  <header class="article-header">
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <p class="meta" data-pagefind-ignore>
+      {{ trans(key="reading_time", lang=lang) }} {{ page.reading_time | default(value=1) }} {{ trans(key="minutes", lang=lang) }}
+      {%- if page.updated %} · {{ trans(key="updated", lang=lang) }}: <time datetime="{{ page.updated }}">{{ page.updated }}</time>{% endif %}
+    </p>
+  </header>
+
+  {% if page.extra.warning %}
+  <div class="callout callout--warning" role="note"><p><strong>সতর্কতা:</strong> {{ page.extra.warning }}</p></div>
+  {% endif %}
+
+  {% if page.toc and page.extra.toc | default(value=true) and page.toc | length > 1 %}
+  <nav class="toc" aria-labelledby="toc-heading" data-pagefind-ignore>
+    <h2 id="toc-heading">{{ trans(key="toc", lang=lang) }}</h2>
+    <ol>
+      {% for h in page.toc %}
+      <li><a href="#{{ h.id }}">{{ h.title }}</a>
+        {% if h.children %}<ol>{% for c in h.children %}<li><a href="#{{ c.id }}">{{ c.title }}</a></li>{% endfor %}</ol>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </nav>
+  {% endif %}
+
+  {{ page.content | safe }}
+</article>
+
+<div data-pagefind-ignore>
+{% set item = page %}
+{% include "partials/license.html" %}
+{% include "partials/pager.html" %}
+</div>
+{% endblock content %}

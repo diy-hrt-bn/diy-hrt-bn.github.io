@@ -1,0 +1,21 @@
+{%- set root = get_section(path="_index.md") -%}
+{%- set cur = current_path | default(value="/") -%}
+<ol class="nav-list">
+{%- for sp in root.subsections -%}
+  {%- set s = get_section(path=sp) -%}
+  {%- if not s.extra.hide_in_nav -%}
+  <li class="nav-section">
+    <a href="{{ s.permalink }}" {% if cur == s.path %}aria-current="page"{% endif %}>
+      <span class="nav-num" aria-hidden="true">{{ loop.index }}</span>{{ s.title }}
+    </a>
+    {%- if s.pages -%}
+    <ol>
+      {%- for p in s.pages -%}
+      <li><a href="{{ p.permalink }}" {% if cur == p.path %}aria-current="page"{% endif %}>{{ p.title }}</a></li>
+      {%- endfor -%}
+    </ol>
+    {%- endif -%}
+  </li>
+  {%- endif -%}
+{%- endfor -%}
+</ol>
