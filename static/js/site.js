@@ -53,8 +53,10 @@
   function applyTheme(t) {
     root.dataset.theme = t;
     if (themeBtn) {
-      themeBtn.setAttribute("aria-label", labels[t] + " (পরিবর্তন করতে চাপুন)");
-      themeBtn.title = labels[t];
+      // same text for tooltip and name, so screen readers don't read it twice
+      var label = labels[t] + " (পরিবর্তন করতে চাপুন)";
+      themeBtn.setAttribute("aria-label", label);
+      themeBtn.title = label;
     }
   }
   if (themeBtn) {
