@@ -1,5 +1,5 @@
 # ট্রান্স DIY হরমোন — Zola configuration
-base_url = "https://diy-hrt-bn.github.io/diy-hormone"   # CI overrides with the live Pages URL
+base_url = "https://diy-hrt-bn.github.io"   # CI overrides with the live Pages URL
 title = "DIY হরমোন"
 description = "ট্রান্সফেমিনিন হরমোন থেরাপি (এইচআরটি) বিষয়ে বাংলায় মুক্ত লাইসেন্সের তথ্যভাণ্ডার — নিরাপত্তা, ওষুধ, রক্ত পরীক্ষা ও ঝুঁকি কমানো।"
 default_language = "bn"
@@ -32,7 +32,7 @@ site_short = "DIY হরমোন"
 author = "DIY হরমোন অনুবাদ দল"
 # Default content license (per-page `extra.license` overrides this)
 default_license = "CC-BY-SA-4.0"
-repo_url = "https://github.com/diy-hrt-bn/diy-hormone"
+repo_url = "https://github.com/diy-hrt-bn/diy-hrt-bn.github.io"
 
 # License registry used by templates/partials/license.html
 [extra.licenses."CC-BY-SA-4.0"]
