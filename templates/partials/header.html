@@ -22,8 +22,8 @@
     </div>
 
     <details class="mobile-menu">
-      <summary>{{ trans(key="menu", lang=lang) }}</summary>
-      <nav aria-label="{{ trans(key='menu', lang=lang) }} (মোবাইল)">
+      <summary id="mobile-menu-title">{{ trans(key="menu", lang=lang) }}</summary>
+      <nav aria-labelledby="mobile-menu-title">
         {% include "partials/nav.html" %}
       </nav>
     </details>

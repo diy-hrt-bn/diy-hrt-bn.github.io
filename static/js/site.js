@@ -83,7 +83,8 @@
     btn.className = "nav-toggle";
     list.id = list.id || "nav-sub-" + i;
     btn.setAttribute("aria-controls", list.id);
-    btn.setAttribute("aria-label", link.textContent.trim() + ": অধ্যায়গুলো");
+    // the section link just before already reads its title
+    btn.setAttribute("aria-label", "অধ্যায়গুলো");
     /** Opens or closes one section's page list. */
     function setOpen(state) { btn.setAttribute("aria-expanded", String(state)); list.hidden = !state; }
     btn.addEventListener("click", function () { setOpen(list.hidden); });

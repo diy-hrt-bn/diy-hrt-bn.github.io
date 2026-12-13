@@ -11,9 +11,9 @@
 
   <div class="layout">
     {% block sidebar %}
-    <nav class="sidebar" id="site-nav" aria-label="{{ trans(key='menu', lang=lang) }}">
+    <nav class="sidebar" id="site-nav" aria-labelledby="sidebar-title">
       <div class="sidebar__head">
-        <span class="sidebar__title">{{ trans(key="menu", lang=lang) }}</span>
+        <span class="sidebar__title" id="sidebar-title" aria-hidden="true">{{ trans(key="menu", lang=lang) }}</span>
         <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-controls="sidebar-list" aria-expanded="true" aria-label="{{ trans(key='sidebar_hide', lang=lang) }}" title="{{ trans(key='sidebar_hide', lang=lang) }}" data-label-hide="{{ trans(key='sidebar_hide', lang=lang) }}" data-label-show="{{ trans(key='sidebar_show', lang=lang) }}"></button>
       </div>
       <div class="sidebar__list" id="sidebar-list">

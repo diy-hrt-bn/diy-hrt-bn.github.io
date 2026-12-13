@@ -13,12 +13,13 @@
 window.addEventListener("DOMContentLoaded", function () {
   if (typeof PagefindUI === "undefined") return;
   var wrap = document.getElementById("search");
+  var SEARCH_LABEL = "এই সাইটে খুঁজুন";
   new PagefindUI({
     element: "#search", showSubResults: true, showImages: false, resetStyles: false,
     translations: {
       placeholder: "এখানে লিখুন (যেমন: ইস্ট্রাডিওল, রক্ত পরীক্ষা)",
       clear_search: "মুছুন", load_more: "আরও ফলাফল",
-      search_label: "এই সাইটে খুঁজুন",
+      search_label: SEARCH_LABEL,
       zero_results: "[SEARCH_TERM] - কোনো ফলাফল পাওয়া যায়নি",
       many_results: "[SEARCH_TERM] - [COUNT]টি ফলাফল",
       one_result: "[SEARCH_TERM] - ১টি ফলাফল",
@@ -30,11 +31,16 @@ window.addEventListener("DOMContentLoaded", function () {
   if (input) {
     input.id = input.id || "site-search-input";
     var lab = document.createElement("label");
-    lab.htmlFor = input.id; lab.textContent = "এই সাইটে খুঁজুন"; lab.className = "search-label";
+    lab.htmlFor = input.id; lab.id = "site-search-label"; lab.textContent = SEARCH_LABEL; lab.className = "search-label";
+    // name the input from the label once; the label itself is not read as extra text
+    lab.setAttribute("aria-hidden", "true");
+    input.setAttribute("aria-labelledby", lab.id);
     // Outside the form: Pagefind positions its icon and clear button from the form top
     var form = input.form || input.parentNode;
     form.parentNode.insertBefore(lab, form);
-    input.setAttribute("aria-label", "এই সাইটে খুঁজুন");
+    // Pagefind's own copies of the same name would be read again
+    input.removeAttribute("aria-label");
+    form.removeAttribute("aria-label");
   }
   // Pagefind's result count is not a live region; mirror it so screen readers hear it
   var status = document.getElementById("search-status");

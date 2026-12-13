@@ -13,8 +13,8 @@
   </header>
 
   {% if show_toc %}
-  <nav class="toc" aria-label="{{ trans(key="toc", lang=lang) }}" data-pagefind-ignore>
-    <h2>{{ trans(key="toc", lang=lang) }}</h2>
+  <nav class="toc" aria-labelledby="toc-heading" data-pagefind-ignore>
+    <h2 id="toc-heading">{{ trans(key="toc", lang=lang) }}</h2>
     <ol>
       {% for h in page.toc %}
       <li><a href="#{{ h.id }}">{{ h.title }}</a>
