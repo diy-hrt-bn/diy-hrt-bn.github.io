@@ -2,8 +2,8 @@
 {%- set lic_key = item.extra.license | default(value=config.extra.default_license) -%}
 {%- set lic = config.extra.licenses[lic_key] -%}
 {%- set src_key = item.extra.source_license | default(value=lic_key) -%}
-<aside class="license-box" aria-labelledby="license-heading">
-  <h2 id="license-heading" class="license-box__title">{{ trans(key="license", lang=lang) }} ও {{ trans(key="source", lang=lang) }}</h2>
+<aside class="license-box" aria-label="{{ trans(key="license", lang=lang) }} ও {{ trans(key="source", lang=lang) }}">
+  <h2 class="license-box__title">{{ trans(key="license", lang=lang) }} ও {{ trans(key="source", lang=lang) }}</h2>
   {%- if item.extra.source_url %}
   <p>
     এই লেখাটি <a href="{{ item.extra.source_url }}" rel="noreferrer" hreflang="{{ item.extra.source_lang | default(value='en') }}"><span lang="{{ item.extra.source_lang | default(value='en') }}">{{ item.extra.source_title }}</span></a>
